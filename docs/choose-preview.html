@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh"><head><meta charset="utf-8"><title>选择页预览 480×352</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #000; }
+  .shell {
+    --ink: #40ff5e; --text: rgba(64,255,94,.88); --muted: rgba(64,255,94,.72);
+    --line: rgba(64,255,94,.24); --line-default: rgba(64,255,94,.48); --active: rgba(64,255,94,.06);
+    width: 480px; height: 352px; box-sizing: border-box; padding: 12px 16px;
+    display: flex; flex-direction: column; gap: 8px;
+    color: var(--text); background: #000; font-family: sans-serif;
+  }
+  .header { width: 100%; height: 32px; flex-shrink: 0; display: flex; align-items: center; }
+  .brand-name { font-size: 17px; line-height: 24px; font-weight: 500; color: var(--ink); }
+  .content { width: 100%; flex: 1 1 0; display: flex; flex-direction: column; }
+  .choose-content { justify-content: center; gap: 8px; }
+  .choose-head { width: 100%; display: flex; flex-direction: column; align-items: center; gap: 4px; }
+  .choose-title { width: 100%; font-size: 22px; line-height: 30px; text-align: center; color: var(--ink); }
+  .choose-sub { width: 100%; font-size: 12px; line-height: 18px; text-align: center; color: var(--muted); }
+  .reel { width: 100%; flex: 1 1 0; display: flex; flex-direction: row; align-items: center; gap: 8px; }
+  .choose-content .reel { flex-grow: 0; justify-content: center; }
+  .side-card { width: 40px; height: 72px; flex-shrink: 0; box-sizing: border-box; padding: 2px;
+    border: 1px solid var(--line); border-radius: 4px; background: #000;
+    display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; }
+  .side-direction { width: 24px; font-size: 20px; line-height: 24px; text-align: center; color: var(--text); }
+  .side-label { width: 30px; font-size: 10px; line-height: 14px; text-align: center; color: var(--muted); }
+  .empty-side { border-style: dashed; opacity: .65; }
+  .study-card { box-sizing: border-box; padding: 6px 10px; border: 1px solid var(--line-default); border-radius: 6px;
+    background: var(--active); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; }
+  .reel .choose-card { height: 96px; flex: 0 0 auto; width: 246px; gap: 4px; }
+  .choose-gloss-main { width: 100%; font-size: 21px; line-height: 27px; text-align: center; color: var(--ink); }
+  .choose-word { width: 100%; font-size: 13px; line-height: 18px; text-align: center; color: var(--text); }
+  .choose-reading { width: 100%; font-size: 13px; line-height: 18px; text-align: center; color: var(--text); }
+  .choose-gloss { width: 100%; font-size: 11px; line-height: 16px; text-align: center; color: var(--muted); }
+  .status-bar { width: 100%; height: 36px; flex-shrink: 0; box-sizing: border-box; padding: 3px 4px;
+    display: flex; align-items: center; justify-content: center; }
+  .status-text { width: 424px; font-size: 11px; line-height: 14px; color: var(--muted); text-align: center; }
+</style></head>
+<body><div class="shell">
+  <div class="header"><div class="brand-name">目で学ぶ</div></div>
+  <div class="content choose-content">
+    <div class="choose-head">
+      <div class="choose-title">你拍的是哪个？</div>
+      <div class="choose-sub">はし · 2 / 3</div>
+    </div>
+    <div class="reel">
+      <div class="side-card"><div class="side-direction">‹</div><div class="side-label">桥</div></div>
+      <div class="study-card choose-card">
+        <div class="choose-gloss-main">筷子</div>
+        <div class="choose-word">箸 · はし</div>
+        <div class="choose-gloss">名词</div>
+      </div>
+      <div class="side-card"><div class="side-direction">›</div><div class="side-label">边缘</div></div>
+    </div>
+  </div>
+  <div class="status-bar"><div class="status-text">左右切换 · 轻触确认 · 双击返回</div></div>
+</div></body></html>

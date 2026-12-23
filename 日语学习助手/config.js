@@ -1,0 +1,1 @@
+export default{model:``,speechEndpoint:``,speechVoice:``,speechToken:``,photoMaxBytes:5*1024*1024,modelTimeoutMs:45e3,audioTimeoutMs:2e4,recordingMaxSeconds:10};

@@ -1,0 +1,21 @@
+[Unit]
+Description=AIUI Japanese speech health and aggregate monitoring
+After=network.target aiui-japanese-speech.service
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/node /opt/aiui-japanese-speech/current/speech-service/monitor.mjs
+Environment=SPEECH_MONITOR_ORIGIN=http://127.0.0.1:18790
+Environment=SPEECH_MONITOR_DIR=/var/lib/aiui-japanese-monitor
+EnvironmentFile=-/etc/aiui-japanese-monitor.env
+DynamicUser=true
+StateDirectory=aiui-japanese-monitor
+StateDirectoryMode=0700
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+MemoryMax=96M
+CPUQuota=10%
+TimeoutStartSec=15

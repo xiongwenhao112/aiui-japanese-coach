@@ -1,0 +1,242 @@
+{
+  "schema": 1,
+  "source": "legacy-curated-import",
+  "edition": "2026-10-18",
+  "wordsSha256": "d810c7da7889bdcaae3e74393dc430c3566e4bb560629d8dc9b2483d3a053584",
+  "records": [
+    {
+      "candidateKey": "1522150:0:0",
+      "japanese": "本",
+      "reading": "ほん",
+      "chinese": "书",
+      "gloss": "book; volume; script",
+      "legacyWordId": "book"
+    },
+    {
+      "candidateKey": "1050390:0:0",
+      "japanese": "コップ",
+      "reading": "こっぷ",
+      "chinese": "杯子",
+      "gloss": "glass (drinking vessel); tumbler",
+      "legacyWordId": "cup"
+    },
+    {
+      "candidateKey": "1157070:0:0",
+      "japanese": "椅子",
+      "reading": "いす",
+      "chinese": "椅子",
+      "gloss": "chair; seat; stool; bench",
+      "legacyWordId": "chair"
+    },
+    {
+      "candidateKey": "1220210:0:0",
+      "japanese": "机",
+      "reading": "つくえ",
+      "chinese": "书桌",
+      "gloss": "desk",
+      "legacyWordId": "desk"
+    },
+    {
+      "candidateKey": "2304550:0:0",
+      "japanese": "スマートフォン",
+      "reading": "すまーとふぉん",
+      "chinese": "手机",
+      "gloss": "smartphone; smart phone",
+      "legacyWordId": "phone"
+    },
+    {
+      "candidateKey": "1101570:0:0",
+      "japanese": "パソコン",
+      "reading": "ぱそこん",
+      "chinese": "电脑",
+      "gloss": "personal computer; PC",
+      "legacyWordId": "computer"
+    },
+    {
+      "candidateKey": "1208910:1:0",
+      "japanese": "カバン",
+      "reading": "かばん",
+      "chinese": "包",
+      "gloss": "bag; satchel; briefcase; basket",
+      "legacyWordId": "bag"
+    },
+    {
+      "candidateKey": "1124170:0:0",
+      "japanese": "ボトル",
+      "reading": "ぼとる",
+      "chinese": "瓶子",
+      "gloss": "bottle",
+      "legacyWordId": "bottle"
+    },
+    {
+      "candidateKey": "1316140:0:0",
+      "japanese": "時計",
+      "reading": "とけい",
+      "chinese": "钟表",
+      "gloss": "clock; watch; timepiece",
+      "legacyWordId": "clock"
+    },
+    {
+      "candidateKey": "1401400:0:0",
+      "japanese": "窓",
+      "reading": "まど",
+      "chinese": "窗户",
+      "gloss": "window",
+      "legacyWordId": "window"
+    },
+    {
+      "candidateKey": "1087820:0:0",
+      "japanese": "ドア",
+      "reading": "どあ",
+      "chinese": "门",
+      "gloss": "door",
+      "legacyWordId": "door"
+    },
+    {
+      "candidateKey": "1194500:0:0",
+      "japanese": "花",
+      "reading": "はな",
+      "chinese": "花",
+      "gloss": "flower; blossom; bloom; petal",
+      "legacyWordId": "flower"
+    },
+    {
+      "candidateKey": "1215030:0:0",
+      "japanese": "観葉植物",
+      "reading": "かんようしょくぶつ",
+      "chinese": "观叶植物",
+      "gloss": "ornamental (foliage) plant; houseplant",
+      "legacyWordId": "plant"
+    },
+    {
+      "candidateKey": "1577670:1:0",
+      "japanese": "眼鏡",
+      "reading": "めがね",
+      "chinese": "眼镜",
+      "gloss": "glasses; eyeglasses; spectacles",
+      "legacyWordId": "glasses"
+    },
+    {
+      "candidateKey": "1299680:0:0",
+      "japanese": "皿",
+      "reading": "さら",
+      "chinese": "盘子",
+      "gloss": "plate; dish; platter; disc",
+      "legacyWordId": "plate"
+    },
+    {
+      "candidateKey": "2057330:0:0",
+      "japanese": "マグカップ",
+      "reading": "まぐかっぷ",
+      "chinese": "马克杯",
+      "gloss": "mug",
+      "legacyWordId": "mug"
+    },
+    {
+      "candidateKey": "2257490:0:0",
+      "japanese": "ノートパソコン",
+      "reading": "のーとぱそこん",
+      "chinese": "笔记本电脑",
+      "gloss": "laptop (computer); notebook (computer)",
+      "legacyWordId": "laptop"
+    },
+    {
+      "candidateKey": "1477110:0:0",
+      "japanese": "鉢植え",
+      "reading": "はちうえ",
+      "chinese": "盆栽植物",
+      "gloss": "potted plant",
+      "legacyWordId": "potted-plant"
+    },
+    {
+      "candidateKey": "1037670:0:0",
+      "japanese": "カップ",
+      "reading": "かっぷ",
+      "chinese": "杯子",
+      "gloss": "cup (drinking vessel, measure, brassiere, prize, etc.)",
+      "legacyWordId": "drinking-cup"
+    },
+    {
+      "candidateKey": "1313070:0:0",
+      "japanese": "歯ブラシ",
+      "reading": "はぶらし",
+      "chinese": "牙刷",
+      "gloss": "toothbrush",
+      "legacyWordId": "toothbrush"
+    },
+    {
+      "candidateKey": "1079090:0:0",
+      "japanese": "ティッシュ",
+      "reading": "てぃっしゅ",
+      "chinese": "纸巾",
+      "gloss": "tissue; facial tissue",
+      "legacyWordId": "tissue"
+    },
+    {
+      "candidateKey": "1079110:0:0",
+      "japanese": "ティッシュペーパー",
+      "reading": "てぃっしゅぺーぱー",
+      "chinese": "纸巾",
+      "gloss": "tissue paper; tissue; facial tissue",
+      "legacyWordId": "tissue-paper"
+    },
+    {
+      "candidateKey": "1214540:0:0",
+      "japanese": "缶",
+      "reading": "かん",
+      "chinese": "罐子",
+      "gloss": "can; tin",
+      "legacyWordId": "can"
+    },
+    {
+      "candidateKey": "2629720:0:0",
+      "japanese": "アルミ缶",
+      "reading": "あるみかん",
+      "chinese": "铝罐",
+      "gloss": "aluminium can; aluminum can",
+      "legacyWordId": "aluminum-can"
+    },
+    {
+      "candidateKey": "1040910:0:0",
+      "japanese": "キーボード",
+      "reading": "きーぼーど",
+      "chinese": "键盘",
+      "gloss": "keyboard",
+      "legacyWordId": "keyboard"
+    }
+  ],
+  "skipped": [
+    {
+      "id": "pen",
+      "reason": "ambiguous"
+    },
+    {
+      "id": "notebook",
+      "reason": "ambiguous"
+    },
+    {
+      "id": "umbrella",
+      "reason": "ambiguous"
+    },
+    {
+      "id": "keys",
+      "reason": "ambiguous"
+    },
+    {
+      "id": "apple",
+      "reason": "ambiguous"
+    },
+    {
+      "id": "monitor",
+      "reason": "ambiguous"
+    },
+    {
+      "id": "screen",
+      "reason": "ambiguous"
+    },
+    {
+      "id": "wall",
+      "reason": "ambiguous"
+    }
+  ]
+}

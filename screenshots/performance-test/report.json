@@ -1,0 +1,45 @@
+{
+  "scope": "Official Ink 0.18.0, synthetic object detections with real full dictionary; mixed-mode verification is deliberately delayed 1800 ms. Verifies progressive rendering, navigation and simulated host speech during background verification. Not live vision accuracy, Japanese audio quality or physical glasses latency.",
+  "reports": [
+    {
+      "mode": "offline-reviewed-fixture",
+      "realVisionModel": false,
+      "physicalCamera": false,
+      "photoSource": "Ink bundled Blob resource",
+      "photoSha256": "3b45cee1ada9b2d58f345c1033e979236648c8ad5ce07ddf0046edeb822156b4",
+      "imageRequests": 1,
+      "selectionRequests": 0,
+      "imageBytesVerified": true,
+      "returnedObjects": 10,
+      "dictionarySelectionFixture": false,
+      "aiSupplementFixture": false,
+      "syntheticTenCardFixture": false,
+      "selectionObjectCounts": [],
+      "scenario": "fast",
+      "firstUsableCardMs": 815,
+      "allCardsMs": 996,
+      "errors": []
+    },
+    {
+      "mode": "offline-reviewed-fixture",
+      "realVisionModel": false,
+      "physicalCamera": false,
+      "photoSource": "Ink bundled Blob resource",
+      "photoSha256": "3b45cee1ada9b2d58f345c1033e979236648c8ad5ce07ddf0046edeb822156b4",
+      "imageRequests": 1,
+      "selectionRequests": 1,
+      "imageBytesVerified": true,
+      "returnedObjects": 10,
+      "dictionarySelectionFixture": false,
+      "aiSupplementFixture": false,
+      "syntheticTenCardFixture": false,
+      "selectionObjectCounts": [
+        1
+      ],
+      "scenario": "mixed",
+      "firstUsableCardMs": 442,
+      "allCardsMs": 2457,
+      "errors": []
+    }
+  ]
+}

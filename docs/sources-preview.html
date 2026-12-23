@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh"><head><meta charset="utf-8"><title>来源页预览 480×352</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #000; }
+  .shell {
+    --ink: #40ff5e; --text: rgba(64,255,94,.88); --muted: rgba(64,255,94,.72);
+    --line: rgba(64,255,94,.24); --line-default: rgba(64,255,94,.48); --active: rgba(64,255,94,.06);
+    width: 480px; height: 352px; box-sizing: border-box; padding: 12px 16px;
+    display: flex; flex-direction: column; gap: 8px;
+    color: var(--text); background: #000; font-family: sans-serif;
+  }
+  .header { width: 100%; height: 32px; flex-shrink: 0; display: flex; align-items: center; }
+  .brand-name { font-size: 17px; line-height: 24px; font-weight: 500; color: var(--ink); }
+  .content { width: 100%; flex: 1 1 0; display: flex; flex-direction: column; }
+  .sources-content { justify-content: center; align-items: center; gap: 8px; }
+  .source-copy { width: 100%; display: flex; flex-direction: column; align-items: flex-start; gap: 4px; }
+  .source-title { width: 100%; font-size: 18px; line-height: 24px; font-weight: 500; color: var(--ink); }
+  .source-name { width: 100%; font-size: 13px; line-height: 18px; color: var(--text); }
+  .source-line { width: 100%; font-size: 11px; line-height: 16px; color: var(--text); }
+  .source-link { width: 100%; font-size: 10px; line-height: 14px; color: var(--muted); }
+  .source-note { width: 100%; font-size: 10px; line-height: 14px; color: var(--muted); }
+  .source-divider { width: 100%; height: 1px; margin: 2px 0; background: var(--line); }
+  .source-actions { width: 100%; display: flex; flex-direction: row; gap: 8px; }
+  .return-button { flex: 1 1 0; height: 32px; box-sizing: border-box; padding: 0; border: 1px solid var(--line-default);
+    border-radius: 4px; display: flex; align-items: center; justify-content: center; }
+  .source-selected { border-color: var(--ink); background: var(--active); }
+  .button-label { font-size: 12px; line-height: 18px; text-align: center; color: var(--text); }
+  .status-bar { width: 100%; height: 36px; flex-shrink: 0; box-sizing: border-box; padding: 3px 4px;
+    display: flex; align-items: center; justify-content: center; }
+  .status-text { width: 424px; font-size: 11px; line-height: 14px; color: var(--muted); text-align: center; }
+</style></head>
+<body><div class="shell">
+  <div class="header"><div class="brand-name">目で学ぶ</div></div>
+  <div class="content sources-content">
+    <div class="source-copy">
+      <div class="source-title">词典与数据来源</div>
+      <div class="source-name">EDRDG · JMdict 日英词典</div>
+      <div class="source-line">2026-10-18 · 218,927 个词条</div>
+      <div class="source-line">© James William Breen 与 EDRDG · CC BY-SA 4.0</div>
+      <div class="source-link">www.edrdg.org/edrdg/licence.html</div>
+      <div class="source-divider"></div>
+      <div class="source-name">真人发音：Tofugu 音频库</div>
+      <div class="source-line">WaniKani 母语者录音 · CC BY-SA 4.0</div>
+      <div class="source-link">github.com/tofugu/japanese-vocabulary-pronunciation-audio</div>
+      <div class="source-note">常用词用真人录音，其余由合成音补齐。</div>
+    </div>
+    <div class="source-actions">
+      <div class="return-button source-selected"><div class="button-label">返回学习</div></div>
+    </div>
+  </div>
+  <div class="status-bar"><div class="status-text">上下选择 · 轻触确认 · 双击返回</div></div>
+</div></body></html>

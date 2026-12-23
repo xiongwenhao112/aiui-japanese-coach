@@ -1,0 +1,7 @@
+{
+  "name": "aiui-japanese-coach",
+  "version": "0.1.1",
+  "description": "基于官方 Rokid AIUI 的实景日语学习助手",
+  "type": "module",
+  "main": "app.js"
+}

@@ -1,0 +1,137 @@
+{
+  "entries": [
+    {
+      "id": "label-kana",
+      "text": "平假名。",
+      "language": "Chinese",
+      "file": "label-kana.wav",
+      "model": "qwen3-tts-flash",
+      "voice": "Cherry",
+      "durationSeconds": 0.96,
+      "synthesisMs": 474,
+      "totalMs": 552,
+      "sha256": "8508d332e7e8b273dbcedf779f90461104a06a0388f3d701fbbe8cd09f891038"
+    },
+    {
+      "id": "label-romaji",
+      "text": "罗马音。",
+      "language": "Chinese",
+      "file": "label-romaji.wav",
+      "model": "qwen3-tts-flash",
+      "voice": "Cherry",
+      "durationSeconds": 0.8,
+      "synthesisMs": 451,
+      "totalMs": 535,
+      "sha256": "3d2993bceb591ef3d1bbf6b3dbab0869e42bcf198c19945a78316ddab45a4059"
+    },
+    {
+      "id": "label-hint",
+      "text": "近似中文读音。",
+      "language": "Chinese",
+      "file": "label-hint.wav",
+      "model": "qwen3-tts-flash",
+      "voice": "Cherry",
+      "durationSeconds": 1.6,
+      "synthesisMs": 609,
+      "totalMs": 639,
+      "sha256": "8f9b4f685af7952d46112d99067ca34e2af150af75179b3c6f07e77ef4d940f9"
+    },
+    {
+      "id": "hint-missing",
+      "text": "暂缺",
+      "language": "Chinese",
+      "file": "hint-missing.wav",
+      "model": "qwen3-tts-flash",
+      "voice": "Cherry",
+      "durationSeconds": 0.8,
+      "synthesisMs": 380,
+      "totalMs": 410,
+      "sha256": "976ba56b15f3ce9d9b987c7abaa4fd1693eb6111cee676781f2b63ea44ab9e0b"
+    },
+    {
+      "id": "hint-book",
+      "text": "厚恩",
+      "language": "Chinese",
+      "file": "hint-book.wav",
+      "model": "qwen3-tts-flash",
+      "voice": "Cherry",
+      "durationSeconds": 0.56,
+      "synthesisMs": 343,
+      "totalMs": 369,
+      "sha256": "3b09b4b8eb63c8ad923be04ec0eaa80d97bf5562e6978db58ca155cd8dcb13dd"
+    },
+    {
+      "id": "hint-desk",
+      "text": "粗库诶",
+      "language": "Chinese",
+      "file": "hint-desk.wav",
+      "model": "qwen3-tts-flash",
+      "voice": "Cherry",
+      "durationSeconds": 1.04,
+      "synthesisMs": 409,
+      "totalMs": 437,
+      "sha256": "e52d0e1198282c6a5d5151db1d94289123dac3a9abc5419b661b9e681bc57de7"
+    },
+    {
+      "id": "hint-monitor",
+      "text": "莫尼塔",
+      "language": "Chinese",
+      "file": "hint-monitor.wav",
+      "model": "qwen3-tts-flash",
+      "voice": "Cherry",
+      "durationSeconds": 0.96,
+      "synthesisMs": 423,
+      "totalMs": 464,
+      "sha256": "19cf2099499b3802a7886da62fb17f068714820cd8885ff8a650a1f34893da09"
+    },
+    {
+      "id": "hint-screen",
+      "text": "嘎咩恩",
+      "language": "Chinese",
+      "file": "hint-screen.wav",
+      "model": "qwen3-tts-flash",
+      "voice": "Cherry",
+      "durationSeconds": 1.04,
+      "synthesisMs": 420,
+      "totalMs": 447,
+      "sha256": "8ac9eb8bc6328284b33c08e51eb9ff7e5b8785eab70a371aadb05adf95c9b83e"
+    },
+    {
+      "id": "hint-wall",
+      "text": "卡呗",
+      "language": "Chinese",
+      "file": "hint-wall.wav",
+      "model": "qwen3-tts-flash",
+      "voice": "Cherry",
+      "durationSeconds": 0.72,
+      "synthesisMs": 378,
+      "totalMs": 404,
+      "sha256": "10f9deae8b44baf5f503ff420a81bc64719d4b6b2fc8a2054092461353712482"
+    },
+    {
+      "id": "hint-keyboard",
+      "text": "基波多",
+      "language": "Chinese",
+      "file": "hint-keyboard.wav",
+      "model": "qwen3-tts-flash",
+      "voice": "Cherry",
+      "durationSeconds": 0.88,
+      "synthesisMs": 441,
+      "totalMs": 472,
+      "sha256": "efd705059f99dde8c7be7cad01d9982ee842e10f255ad3f389780efb1a90ee0b"
+    },
+    {
+      "id": "word-keyboard",
+      "text": "きーぼーど",
+      "language": "Japanese",
+      "file": "word-keyboard.wav",
+      "model": "qwen3-tts-flash",
+      "voice": "Cherry",
+      "durationSeconds": 1.28,
+      "synthesisMs": 460,
+      "totalMs": 488,
+      "sha256": "925d4c2566aeca82ddeeb5f56daeaddef0a7b02a649733d763c22c0979ce5499"
+    }
+  ],
+  "scope": "Generated from configured Qwen TTS. PCM, text and duration checked; not human pronunciation certification or glasses playback verification."
+}

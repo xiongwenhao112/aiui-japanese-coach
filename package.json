@@ -1,0 +1,44 @@
+{
+  "name": "aiui-japanese-coach",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "基于官方 Rokid AIUI 的实景日语学习助手",
+  "main": "app.js",
+  "scripts": {
+    "check": "node tools/check.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "build": "npm run check && node tools/build.mjs",
+    "build:download-check": "npm run check && node tools/build.mjs --download-check",
+    "build:device-check": "npm run check && node tools/build.mjs --device-check",
+    "build:compact": "npm run check && node tools/build.mjs --compact",
+    "dictionary:update": "node tools/update-dictionary.mjs && node tools/build-hot-dictionary.mjs",
+    "preview": "npm run build && node tools/preview-local.mjs",
+    "preview:official": "aix preview dist/japanese-coach.aix",
+    "speech": "node --env-file-if-exists=speech-service/.env speech-service/server.mjs",
+    "build:online": "npm run check && node tools/build.mjs --online",
+    "dictionary:service:build": "node tools/build-dictionary-service.mjs",
+    "dictionary:serve": "node dictionary-service/server.mjs",
+    "build:personal": "npm run check && node tools/build.mjs --online --direct",
+    "speech:verified": "node --env-file-if-exists=speech-service/.env speech-service/verified-server.mjs",
+    "accuracy:report": "node tools/accuracy-report.mjs",
+    "speech:service:build": "node tools/build-speech-service.mjs",
+    "experience:report": "node tools/experience-report.mjs",
+    "speech:prewarm": "node tools/prewarm-speech.mjs",
+    "evaluation:live": "node tools/live-scene-evaluation.mjs",
+    "speech:load": "node tools/speech-load.mjs",
+    "speech:monitor": "node speech-service/monitor.mjs",
+    "audio:pack": "node --env-file-if-exists=speech-service/.env tools/build-audio-pack.mjs --scope all --concurrency 48 --interval 250 --asr-sample 3",
+    "audio:pack:status": "node tools/build-audio-pack.mjs --status",
+    "lexicon:build": "node tools/build-lexicon.mjs",
+    "lexicon:zh": "node tools/build-chinese-glosses.mjs --scope all --batch 20 --concurrency 6",
+    "lexicon:merge": "node tools/merge-lexicon.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "devDependencies": {
+    "@yodaos-pkg/aix-cli": "0.10.1",
+    "@yodaos-pkg/ink": "0.19.0"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "agentName": "日语学习助手",
+  "agentDesc": "拍一下眼前场景，最多五张日语词卡，选中听音、跟读并回放。",
+  "agentPrompt": "当用户要求打开日语学习助手、拍照学日语或学习眼前物品的日语时，以 _blank 打开 pages/index/index 全屏页面。此应用需要拍照、播放与录音，不使用 _current 对话卡片。等待用户主动拍照，展示最多五个清晰实物的学习卡片，选中后使用眼镜宿主的语音能力播放假名读音。",
+  "nativeVersion": "0.1.1",
+  "engine": ">=0.18.0",
+  "pages": ["pages/index/index"],
+  "permissions": ["CAMERA", "RECORD_AUDIO"],
+  "window": {
+    "navigationBarTitleText": "目で学ぶ · 日语学习助手",
+    "backgroundColor": "#000000"
+  }
+}

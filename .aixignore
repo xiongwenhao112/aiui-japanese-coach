@@ -1,0 +1,15 @@
+node_modules/
+dist/
+tests/
+tools/
+speech-service/
+docs/
+screenshots/
+package-lock.json
+README.md
+.env
+.env.*
+.git/
+.gitignore
+.aixignore
+.DS_Store

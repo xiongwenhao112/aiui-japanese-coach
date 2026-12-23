@@ -1,0 +1,39 @@
+<!doctype html><html lang="zh"><head><meta charset="utf-8"><title>首页预览 480×352</title>
+<style>
+  html,body{margin:0;padding:0;background:#000}
+  .shell{--ink:#40ff5e;--text:rgba(64,255,94,.88);--muted:rgba(64,255,94,.72);--line:rgba(64,255,94,.24);--line-default:rgba(64,255,94,.48);--active:rgba(64,255,94,.06);
+    width:480px;height:352px;box-sizing:border-box;padding:12px 16px;display:flex;flex-direction:column;gap:8px;color:var(--text);background:#000;font-family:sans-serif}
+  .header{width:100%;height:32px;flex-shrink:0;display:flex;align-items:center}
+  .brand-name{font-size:17px;line-height:24px;font-weight:500;color:var(--ink)}
+  .content{width:100%;flex:1 1 0;display:flex;flex-direction:column}
+  .home-content{justify-content:center;gap:14px}
+  .home-hero{width:100%;display:flex;flex-direction:column;align-items:center;gap:6px}
+  .home-title{font-size:30px;line-height:38px;font-weight:500;text-align:center;color:var(--ink)}
+  .home-sub{font-size:12px;line-height:18px;text-align:center;color:var(--muted)}
+  .home-features{width:100%;display:flex;flex-direction:column;gap:4px}
+  .feature-line{width:100%;font-size:11px;line-height:17px;color:var(--text)}
+  .home-actions{width:100%;display:flex;flex-direction:row;gap:10px}
+  .home-action{flex:1 1 0;height:40px;box-sizing:border-box;border:1px solid var(--line-default);border-radius:6px;display:flex;align-items:center;justify-content:center}
+  .selected{border-color:var(--ink);background:var(--active)}
+  .button-label{font-size:12px;line-height:18px;text-align:center;color:var(--text)}
+  .status-bar{width:100%;height:36px;flex-shrink:0;box-sizing:border-box;padding:3px 4px;display:flex;align-items:center;justify-content:center}
+  .status-text{width:424px;font-size:11px;line-height:14px;color:var(--muted);text-align:center}
+</style></head><body><div class="shell">
+  <div class="header"><div class="brand-name">目で学ぶ</div></div>
+  <div class="content home-content">
+    <div class="home-hero">
+      <div class="home-title">拍照学日语</div>
+      <div class="home-sub">对准物品拍一张，学会它的日语说法</div>
+    </div>
+    <div class="home-features">
+      <div class="feature-line">· 认出物品，给出日语词形、假名和罗马音</div>
+      <div class="feature-line">· 每个词都有中文释义，常用词配真人录音</div>
+      <div class="feature-line">· 左右滑动切换词卡，轻触卡片听发音</div>
+    </div>
+    <div class="home-actions">
+      <div class="home-action selected"><div class="button-label">开始使用</div></div>
+      <div class="home-action"><div class="button-label">词典来源</div></div>
+    </div>
+  </div>
+  <div class="status-bar"><div class="status-text">左右滑动选择 · 轻触确认</div></div>
+</div></body></html>

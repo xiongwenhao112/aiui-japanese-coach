@@ -1,0 +1,148 @@
+{
+  "mode": "offline-reviewed-fixture",
+  "realVisionModel": false,
+  "physicalCamera": false,
+  "photoSource": "Ink bundled Blob resource",
+  "photoSha256": "3b45cee1ada9b2d58f345c1033e979236648c8ad5ce07ddf0046edeb822156b4",
+  "imageRequests": 1,
+  "selectionRequests": 0,
+  "imageBytesVerified": true,
+  "returnedObjects": 5,
+  "dictionarySelectionFixture": false,
+  "aiSupplementFixture": false,
+  "syntheticTenCardFixture": false,
+  "selectionObjectCounts": [],
+  "fixtureProject": "dist/studio-online-0.5.2",
+  "partialDictionary": false,
+  "remoteDictionary": true,
+  "dictionaryBatches": [
+    {
+      "transport": "wx.request",
+      "queries": 5,
+      "elapsedMs": 103
+    }
+  ],
+  "officialRuntime": "Ink 0.18.0",
+  "cardScreenshots": 5,
+  "sliderIndices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    3,
+    2,
+    1,
+    0
+  ],
+  "cardStates": [
+    {
+      "japanese": "本",
+      "reading": "ほん",
+      "dictionaryStatus": "matched"
+    },
+    {
+      "japanese": "マグカップ",
+      "reading": "まぐかっぷ",
+      "dictionaryStatus": "matched"
+    },
+    {
+      "japanese": "りんご",
+      "reading": "りんご",
+      "dictionaryStatus": "matched"
+    },
+    {
+      "japanese": "スマートフォン",
+      "reading": "すまーとふぉん",
+      "dictionaryStatus": "matched"
+    },
+    {
+      "japanese": "鍵",
+      "reading": "かぎ",
+      "dictionaryStatus": "matched"
+    },
+    {
+      "japanese": "スマートフォン",
+      "reading": "すまーとふぉん",
+      "dictionaryStatus": "matched"
+    },
+    {
+      "japanese": "りんご",
+      "reading": "りんご",
+      "dictionaryStatus": "matched"
+    },
+    {
+      "japanese": "マグカップ",
+      "reading": "まぐかっぷ",
+      "dictionaryStatus": "matched"
+    },
+    {
+      "japanese": "本",
+      "reading": "ほん",
+      "dictionaryStatus": "matched"
+    },
+    {
+      "japanese": "マグカップ",
+      "reading": "まぐかっぷ",
+      "dictionaryStatus": "matched"
+    },
+    {
+      "japanese": "りんご",
+      "reading": "りんご",
+      "dictionaryStatus": "matched"
+    },
+    {
+      "japanese": "スマートフォン",
+      "reading": "すまーとふぉん",
+      "dictionaryStatus": "matched"
+    },
+    {
+      "japanese": "鍵",
+      "reading": "かぎ",
+      "dictionaryStatus": "matched"
+    },
+    {
+      "japanese": "スマートフォン",
+      "reading": "すまーとふぉん",
+      "dictionaryStatus": "matched"
+    },
+    {
+      "japanese": "りんご",
+      "reading": "りんご",
+      "dictionaryStatus": "matched"
+    },
+    {
+      "japanese": "マグカップ",
+      "reading": "まぐかっぷ",
+      "dictionaryStatus": "matched"
+    },
+    {
+      "japanese": "本",
+      "reading": "ほん",
+      "dictionaryStatus": "matched"
+    }
+  ],
+  "directRequests": [
+    {
+      "text": "りんご。",
+      "language": "Japanese"
+    },
+    {
+      "text": "林果",
+      "language": "Chinese"
+    }
+  ],
+  "verificationRequests": [
+    {
+      "transcript": "りんご。"
+    }
+  ],
+  "phoneRejected": false,
+  "directCompleted": true,
+  "directPlaybackCount": 2,
+  "directThrottled": true,
+  "directTransport": "wx.request",
+  "errors": [],
+  "dictionaryScope": "Real configured HTTPS dictionary service, no mocked dictionary results.",
+  "scope": "Official Ink direct-provider request, language segmentation, WAV parsing/joining, playback completion and UI. Vision and speech upstream calls use fixtures/test tones; the book uses its packaged speech assets. No physical glasses or human pronunciation review."
+}

@@ -1,0 +1,32 @@
+{
+  "officialRuntime": "Ink 0.18.0",
+  "cases": [
+    "capture",
+    "capturing",
+    "recognizing",
+    "verifying",
+    "repairing",
+    "permission-error",
+    "empty",
+    "first-card",
+    "tenth-card",
+    "long-fields",
+    "extended-word",
+    "retry-error",
+    "retrying",
+    "ai-card",
+    "playing",
+    "preparing-audio",
+    "partial-failure",
+    "sources"
+  ],
+  "viewports": [
+    "480×352",
+    "640×480"
+  ],
+  "screenshots": 42,
+  "errors": [],
+  "loadingMotion": "Frames differ at a fixed 4/8 loaded count in both viewports.",
+  "longCardScroll": "Down and Up change the displayed content in both viewports; boundaries require screenshot review.",
+  "scope": "Injected UI states in the official Ink runtime, including maximum-length fields, pending/retry, permission/network errors, all capture phases and dictionary source. Screenshots require visual review; no live model, actual camera, real pronunciation or physical glasses test."
+}

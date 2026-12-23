@@ -1,0 +1,9 @@
+{
+  "agentName": "加载动画方案预览",
+  "agentDesc": "四种轻量加载动效，仅演示界面。",
+  "nativeVersion": "0.1.0",
+  "engine": ">=0.18.0",
+  "pages": ["pages/index/index"],
+  "permissions": [],
+  "window": {"backgroundColor": "#000000", "navigationBarTitleText": "加载动画预览"}
+}

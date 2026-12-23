@@ -1,0 +1,140 @@
+[
+ {
+  "id": "11-fridge",
+  "prompt": "写实照片：打开的冰箱内部，有牛奶瓶、鸡蛋、蔬菜、玻璃罐、罐头和奶酪，明亮内部灯光，清晰对焦",
+  "expect": [
+   "bottle",
+   "egg",
+   "vegetable",
+   "jar",
+   "can",
+   "cheese"
+  ],
+  "path": "/tmp/scenes/11-fridge.jpg",
+  "bytes": 230476
+ },
+ {
+  "id": "12-stationery",
+  "prompt": "写实照片：桌面上散落着铅笔、剪刀、尺子、橡皮、笔记本和胶水，俯视，清晰对焦",
+  "expect": [
+   "pencil",
+   "scissors",
+   "ruler",
+   "eraser",
+   "notebook",
+   "glue"
+  ],
+  "path": "/tmp/scenes/12-stationery.jpg",
+  "bytes": 256534
+ },
+ {
+  "id": "13-backpack",
+  "prompt": "写实照片：一个摊开的背包旁放着笔记本电脑、充电器、笔记本、笔、耳机、水瓶、钥匙和钱包，俯视，清晰对焦",
+  "expect": [
+   "backpack",
+   "laptop",
+   "charger",
+   "notebook",
+   "pen",
+   "headphones",
+   "bottle",
+   "keys",
+   "wallet"
+  ],
+  "path": "/tmp/scenes/13-backpack.jpg",
+  "bytes": 301858
+ },
+ {
+  "id": "14-dining",
+  "prompt": "写实照片：餐桌上有白色盘子、汤碗、筷子、勺子、玻璃杯和餐巾，俯视微斜，清晰对焦",
+  "expect": [
+   "plate",
+   "bowl",
+   "chopsticks",
+   "spoon",
+   "glass",
+   "napkin"
+  ],
+  "path": "/tmp/scenes/14-dining.jpg",
+  "bytes": 199724
+ },
+ {
+  "id": "15-balcony",
+  "prompt": "写实照片：阳台上有一盆绿植、一个洒水壶、一把椅子、一张小桌子和一把扫帚，白天，清晰对焦",
+  "expect": [
+   "potted plant",
+   "watering can",
+   "chair",
+   "table",
+   "broom"
+  ],
+  "path": "/tmp/scenes/15-balcony.jpg",
+  "bytes": 294729
+ },
+ {
+  "id": "16-gym",
+  "prompt": "写实照片：健身房地上有哑铃、一瓶水、一条毛巾、一张瑜伽垫和一个健身球，自然光，清晰对焦",
+  "expect": [
+   "dumbbell",
+   "bottle",
+   "towel",
+   "mat",
+   "ball"
+  ],
+  "path": "/tmp/scenes/16-gym.jpg",
+  "bytes": 244164
+ },
+ {
+  "id": "17-nightdesk",
+  "prompt": "写实照片：夜晚的书桌，一盏台灯、一本打开的书、一个马克杯、一部手机和一副眼镜，暖黄灯光，清晰对焦",
+  "expect": [
+   "lamp",
+   "book",
+   "mug",
+   "cell phone",
+   "glasses"
+  ],
+  "path": "/tmp/scenes/17-nightdesk.jpg",
+  "bytes": 147146
+ },
+ {
+  "id": "18-toolbox",
+  "prompt": "写实照片：工具箱里有锤子、螺丝刀、扳手、钳子、卷尺和钉子，金属质感，清晰对焦",
+  "expect": [
+   "hammer",
+   "screwdriver",
+   "wrench",
+   "pliers",
+   "tape measure",
+   "nail"
+  ],
+  "path": "/tmp/scenes/18-toolbox.jpg",
+  "bytes": 235448
+ },
+ {
+  "id": "19-bookshelf",
+  "prompt": "写实照片：木质书架上摆满各种书、一个相框、一盆小绿植和一个闹钟，自然光，清晰对焦",
+  "expect": [
+   "book",
+   "picture frame",
+   "potted plant",
+   "alarm clock"
+  ],
+  "path": "/tmp/scenes/19-bookshelf.jpg",
+  "bytes": 297321
+ },
+ {
+  "id": "20-picnic",
+  "prompt": "写实照片：草地上铺着野餐垫，篮子里有三明治、一个苹果、一瓶饮料和一个球，晴天，清晰对焦",
+  "expect": [
+   "mat",
+   "basket",
+   "sandwich",
+   "apple",
+   "bottle",
+   "ball"
+  ],
+  "path": "/tmp/scenes/20-picnic.jpg",
+  "bytes": 391988
+ }
+]

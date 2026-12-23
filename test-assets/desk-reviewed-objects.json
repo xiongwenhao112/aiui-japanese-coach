@@ -1,0 +1,56 @@
+{
+  "provenance": "助手查看 AI 生成照片后校对的离线数据，不是应用在线图片模型的推理输出。confidence 仅供流程测试。",
+  "objects": [
+    {
+      "japanese": "本",
+      "reading": "ほん",
+      "romaji": "hon",
+      "chinese": "书",
+      "example": "これは本です。",
+      "translation": "这是一本书。",
+      "confidence": 0.99,
+      "x": 0.15
+    },
+    {
+      "japanese": "マグカップ",
+      "reading": "マグカップ",
+      "romaji": "magukappu",
+      "chinese": "马克杯",
+      "example": "マグカップにコーヒーがあります。",
+      "translation": "马克杯里有咖啡。",
+      "confidence": 0.99,
+      "x": 0.39,
+      "chinesePronunciation": "玛古卡（停一拍）普"
+    },
+    {
+      "japanese": "りんご",
+      "reading": "りんご",
+      "romaji": "ringo",
+      "chinese": "苹果",
+      "example": "りんごを食べます。",
+      "translation": "吃苹果。",
+      "confidence": 0.99,
+      "x": 0.58
+    },
+    {
+      "japanese": "スマートフォン",
+      "reading": "スマートフォン",
+      "romaji": "sumātofon",
+      "chinese": "手机",
+      "example": "これは私のスマートフォンです。",
+      "translation": "这是我的手机。",
+      "confidence": 0.99,
+      "x": 0.76
+    },
+    {
+      "japanese": "鍵",
+      "reading": "かぎ",
+      "romaji": "kagi",
+      "chinese": "钥匙",
+      "example": "鍵を探しています。",
+      "translation": "正在找钥匙。",
+      "confidence": 0.99,
+      "x": 0.91
+    }
+  ]
+}

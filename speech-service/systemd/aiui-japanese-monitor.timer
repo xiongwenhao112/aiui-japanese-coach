@@ -1,0 +1,11 @@
+[Unit]
+Description=Sample AIUI Japanese speech service once per minute
+
+[Timer]
+OnBootSec=30s
+OnUnitActiveSec=60s
+AccuracySec=5s
+Unit=aiui-japanese-monitor.service
+
+[Install]
+WantedBy=timers.target

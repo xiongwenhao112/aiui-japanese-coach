@@ -1,0 +1,1 @@
+export default{globalData:{name:`日语学习助手`,version:`0.1.1`}};

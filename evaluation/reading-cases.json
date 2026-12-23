@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "kind": "reference-only",
+  "scope": "本文件为规则回归与人工听音选题，不含照片、用户记录、真人评审结果或实机通过声明。罗马音使用当前项目约定：显式ー用长音符，おう等保留拼写。",
+  "cases": [
+    { "id": "short-book", "japanese": "本", "reading": "ほん", "romaji": "hon", "chinese": "书", "risk": "短词、多读句子" },
+    { "id": "short-wall", "japanese": "壁", "reading": "かべ", "romaji": "kabe", "chinese": "墙壁", "risk": "短词" },
+    { "id": "stop-cup", "japanese": "コップ", "reading": "こっぷ", "romaji": "koppu", "chinese": "杯子", "risk": "促音" },
+    { "id": "loanword-keyboard", "japanese": "キーボード", "reading": "きーぼーど", "romaji": "kībōdo", "chinese": "键盘", "risk": "两个长音" },
+    { "id": "loanword-phone", "japanese": "スマートフォン", "reading": "すまーとふぉん", "romaji": "sumātofon", "chinese": "智能手机", "risk": "长音、外来语小假名" },
+    { "id": "loanword-tissue", "japanese": "ティッシュ", "reading": "てぃっしゅ", "romaji": "tisshu", "chinese": "纸巾", "risk": "外来语小假名、促音、拗音" },
+    { "id": "mixed-toothbrush", "japanese": "歯ブラシ", "reading": "はぶらし", "romaji": "haburashi", "chinese": "牙刷", "risk": "汉字片假名混写" },
+    { "id": "written-vowels-fridge", "japanese": "冷蔵庫", "reading": "れいぞうこ", "romaji": "reizouko", "chinese": "冰箱", "risk": "えい、おう书写与发音" },
+    { "id": "nasal-plant", "japanese": "観葉植物", "reading": "かんようしょくぶつ", "romaji": "kan'youshokubutsu", "chinese": "观叶植物", "risk": "鼻音分隔、复合词" },
+    { "id": "stop-soap", "japanese": "石鹸", "reading": "せっけん", "romaji": "sekken", "chinese": "肥皂", "risk": "促音、末尾鼻音" },
+    { "id": "homophone-chopsticks", "japanese": "箸", "reading": "はし", "romaji": "hashi", "chinese": "筷子", "risk": "与橋同假名，ASR无法认证音高" },
+    { "id": "homophone-bridge", "japanese": "橋", "reading": "はし", "romaji": "hashi", "chinese": "桥", "risk": "与箸同假名，必须结合词义评审" },
+    { "id": "same-spelling-raw-food", "japanese": "生物", "reading": "なまもの", "romaji": "namamono", "chinese": "生食／未烹调食物", "risk": "同形异读；汉字转写不能证明读音" },
+    { "id": "same-spelling-organism", "japanese": "生物", "reading": "せいぶつ", "romaji": "seibutsu", "chinese": "生物", "risk": "同形异读；不应仅凭照片强制选为教学词" }
+  ]
+}

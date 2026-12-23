@@ -1,0 +1,146 @@
+{
+  "mode": "offline-reviewed-fixture",
+  "realVisionModel": false,
+  "physicalCamera": false,
+  "photoSource": "Ink bundled Blob resource",
+  "photoSha256": "3b45cee1ada9b2d58f345c1033e979236648c8ad5ce07ddf0046edeb822156b4",
+  "imageRequests": 1,
+  "selectionRequests": 2,
+  "imageBytesVerified": true,
+  "returnedObjects": 10,
+  "dictionarySelectionFixture": false,
+  "aiSupplementFixture": false,
+  "syntheticTenCardFixture": true,
+  "selectionObjectCounts": [
+    5,
+    1
+  ],
+  "indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    8,
+    7,
+    6,
+    5,
+    4,
+    3,
+    2,
+    1,
+    0
+  ],
+  "states": [
+    {
+      "japanese": "本",
+      "reading": "ほん",
+      "dictionaryStatus": "matched"
+    },
+    {
+      "japanese": "マグカップ",
+      "reading": "まぐかっぷ",
+      "dictionaryStatus": "matched"
+    },
+    {
+      "japanese": "りんご",
+      "reading": "りんご",
+      "dictionaryStatus": "matched"
+    },
+    {
+      "japanese": "スマートフォン",
+      "reading": "すまーとふぉん",
+      "dictionaryStatus": "matched"
+    },
+    {
+      "japanese": "鍵",
+      "reading": "かぎ",
+      "dictionaryStatus": "matched"
+    },
+    {
+      "japanese": "冷蔵庫",
+      "reading": "れいぞうこ",
+      "dictionaryStatus": "matched"
+    },
+    {
+      "japanese": "鏡",
+      "reading": "かがみ",
+      "dictionaryStatus": "matched"
+    },
+    {
+      "japanese": "自転車",
+      "reading": "じてんしゃ",
+      "dictionaryStatus": "matched"
+    },
+    {
+      "japanese": "タオル",
+      "reading": "たおる",
+      "dictionaryStatus": "matched"
+    },
+    {
+      "japanese": "キーボード",
+      "reading": "きーぼーど",
+      "dictionaryStatus": "matched"
+    },
+    {
+      "japanese": "タオル",
+      "reading": "たおる",
+      "dictionaryStatus": "matched"
+    },
+    {
+      "japanese": "自転車",
+      "reading": "じてんしゃ",
+      "dictionaryStatus": "matched"
+    },
+    {
+      "japanese": "鏡",
+      "reading": "かがみ",
+      "dictionaryStatus": "matched"
+    },
+    {
+      "japanese": "冷蔵庫",
+      "reading": "れいぞうこ",
+      "dictionaryStatus": "matched"
+    },
+    {
+      "japanese": "鍵",
+      "reading": "かぎ",
+      "dictionaryStatus": "matched"
+    },
+    {
+      "japanese": "スマートフォン",
+      "reading": "すまーとふぉん",
+      "dictionaryStatus": "matched"
+    },
+    {
+      "japanese": "りんご",
+      "reading": "りんご",
+      "dictionaryStatus": "matched"
+    },
+    {
+      "japanese": "マグカップ",
+      "reading": "まぐかっぷ",
+      "dictionaryStatus": "matched"
+    },
+    {
+      "japanese": "本",
+      "reading": "ほん",
+      "dictionaryStatus": "matched"
+    }
+  ],
+  "speech": {
+    "text": "平假名：きーぼーど。罗马音：kībōdo。近似中文读音：暂缺。",
+    "mode": "immediate",
+    "path": "speak",
+    "completed": true,
+    "testToneOnly": true
+  },
+  "errors": [],
+  "officialRuntime": "Ink 0.18.0",
+  "scope": "Synthetic ten-object detections, actual complete dictionary, mocked sense selection and host speech. Tests automatic rename/retrieval repair with the original photo, all ten cards, sequential navigation, sources and return. No live vision accuracy, real Japanese audio or physical-glasses validation."
+}

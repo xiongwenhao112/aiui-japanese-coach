@@ -1,0 +1,15 @@
+{
+  "note": "Hand-authored lexical fixtures, not live photo detections or an accuracy benchmark.",
+  "objects": [
+    {"japanese":"冷蔵庫","reading":"れいぞうこ","chinese":"冰箱","meaning":"refrigerator"},
+    {"japanese":"電子レンジ","reading":"でんしれんじ","chinese":"微波炉","meaning":"microwave oven"},
+    {"japanese":"自転車","reading":"じてんしゃ","chinese":"自行车","meaning":"bicycle"},
+    {"japanese":"タオル","reading":"たおる","chinese":"毛巾","meaning":"towel"},
+    {"japanese":"鏡","reading":"かがみ","chinese":"镜子","meaning":"mirror"},
+    {"japanese":"マウス","reading":"まうす","chinese":"鼠标","meaning":"computer mouse"},
+    {"japanese":"ドライバー","reading":"どらいばー","chinese":"螺丝刀","meaning":"screwdriver"},
+    {"japanese":"箸","reading":"はし","chinese":"筷子","meaning":"chopsticks"},
+    {"japanese":"石鹸","reading":"せっけん","chinese":"肥皂","meaning":"soap"},
+    {"japanese":"充電器","reading":"じゅうでんき","chinese":"充电器","meaning":"battery charger"}
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "note": "Narrow, documented Chinese corrections based on JMdict sense context. These are not an assertion of human review of the whole table.",
+  "corrections": [
+    {
+      "id": "jmdict-1030630-aviation-elevator-v1",
+      "keys": ["1030630:0:1", "1030630:1:1"],
+      "entryId": "1030630",
+      "sense": 1,
+      "forms": [
+        { "key": "1030630:0:1", "japanese": "エレベーター", "reading": "えれべーたー" },
+        { "key": "1030630:1:1", "japanese": "エレベータ", "reading": "えれべーた" }
+      ],
+      "glossEn": "elevator",
+      "fields": ["aviat"],
+      "glossZh": "升降舵",
+      "chineseSource": "dictionary-context-correction",
+      "evidence": {
+        "dictionary": "EDRDG JMdict",
+        "source": "dictionary-source/JMdict_e.gz",
+        "entryId": "1030630",
+        "sense": 1,
+        "field": "aviat",
+        "english": "elevator",
+        "explanation": "JMdict distinguishes the ordinary elevator/lift sense from the aviation elevator sense. The latter denotes the aircraft control surface, not a passenger lift. This correction applies only to the two recorded forms of that exact sense."
+      }
+    }
+  ]
+}

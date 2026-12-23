@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "kind": "template",
+  "appVersion": "1.0.0",
+  "metadata": {
+    "device": null,
+    "firmware": null,
+    "rokidApp": null,
+    "ink": null,
+    "visionModel": null,
+    "speechModel": null,
+    "voice": null,
+    "dictionaryEdition": null,
+    "testDate": null
+  },
+  "scenes": [
+    {
+      "id": "replace-with-photo-id",
+      "category": "填写实际场景，例如厨房／办公／户外",
+      "conditions": "填写清晰／暗光／遮挡／远处小物",
+      "annotationReviewer": null,
+      "expectedObjects": [],
+      "runs": [
+        {
+          "id": "replace-with-photo-id-cold-1",
+          "status": "pending",
+          "cacheState": "cold",
+          "cacheDescription": "记录词典和音频缓存均未命中，还是只有眼镜本地为空",
+          "network": null,
+          "evidence": null,
+          "recognitionReviewer": null,
+          "cards": [],
+          "timingsMs": {
+            "captureToCardsMs": null,
+            "captureToAllSettledMs": null,
+            "tapToSoundMs": null
+          },
+          "notes": null
+        },
+        {
+          "id": "replace-with-photo-id-warm-1",
+          "status": "pending",
+          "cacheState": "warm",
+          "cacheDescription": "记录具体命中眼镜内存、设备持久缓存还是服务端缓存",
+          "network": null,
+          "evidence": null,
+          "recognitionReviewer": null,
+          "cards": [],
+          "timingsMs": {
+            "captureToCardsMs": null,
+            "captureToAllSettledMs": null,
+            "tapToSoundMs": null
+          },
+          "notes": null
+        }
+      ]
+    }
+  ]
+}

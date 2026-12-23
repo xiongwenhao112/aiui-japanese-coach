@@ -1,0 +1,23 @@
+Tool: built-in image_gen
+Asset: preview-1.0.0.png
+
+Use case: ads-marketing.
+Create one finished landscape 16:9 promotional preview image for the existing Chinese-language Rokid smart-glasses app “拍照学日语”, version 1.0.0. This is a polished product preview asset, not an actual screenshot. Render crisp high-quality Chinese and Japanese typography.
+
+Art direction: understated premium editorial product design, deep charcoal/black background with clean vivid green accents inspired by the app’s monochrome green interface. Warm realistic tabletop photography should provide contrast. Spacious, calm, carefully aligned, sharp text. No purple gradients, excessive neon bloom, sci-fi clutter, stock-template badges or invented logos.
+
+Composition: clear headline and concise subheading in generous upper negative space; below, a cohesive scene-to-card visual. Show an elegant natural-light desk vignette with a clearly recognizable closed paper book as the focal object, a plain ceramic mug and small leafy plant as secondary background context. One thin green camera focus frame precisely encloses the book. A restrained connector leads to a dark, green-bordered Japanese vocabulary card beside the scene. Keep the book and card prominent. The photograph is integrated with the dark poster using refined soft edges, not a smartphone mockup. A neat bottom strip contains three evenly spaced feature captions with very simple outline icons.
+
+Text, exact:
+Headline: “拍照学日语”
+Subheading: “眼前的物品，变成日语词卡”
+Vocabulary card: large main Japanese word “本”; beneath it four neatly aligned label/value rows:
+“平假名”  “ほん”
+“罗马音”  “hon”
+“词性”  “名词”
+“中文”  “书”
+Feature captions: “拍照识物”   “词典核对”   “轻触听音”
+Small identity line: “目で学ぶ · 1.0.0”
+Tiny secondary footer label: “功能示意”
+
+Use consistent modern sans-serif Chinese/Japanese typography, generous spacing, readable at thumbnail size. The vocabulary card has all five actual product fields and a small unobtrusive speaker glyph, no extra buttons or fake controls. No romanization errors, no English filler, no extra text. Do not imply instant recognition, total accuracy, unlimited actual recognition capability, or that every audio clip is human recorded. No people, no glasses hardware render, no external brand logo, no watermark. Produce a complete refined ready-to-use image.

@@ -1,0 +1,1257 @@
+{
+  "schema": 1,
+  "dataset": "synthetic-scenes-v1",
+  "createdDate": "2026-10-21",
+  "synthetic": true,
+  "annotationStatus": "model-visual-reviewed-not-human-ground-truth",
+  "scope": "AI-generated scene regression fixtures; no physical camera, glasses or human pronunciation validation. Expected objects are visible major types, acceptableBackground prevents legitimate contextual objects being scored as false positives. Ambiguous contents are noted.",
+  "generator": "built-in image_gen",
+  "complete": true,
+  "requestedSceneCount": 10,
+  "scenes": [
+    {
+      "id": "01-office-desk",
+      "prompt": "Use case: photorealistic-natural. Asset type: synthetic visual recognition evaluation photo. Generate one realistic landscape photograph, single continuous scene, not a collage. First-person eye-height looking slightly down at a home office desk in natural daylight. Ten distinct salient object types are clearly separated and fully visible: a desktop monitor with blank dark screen, keyboard, computer mouse, smartphone with dark screen, ceramic mug, closed hardback book with blank cover, ballpoint pen, desk lamp, over-ear headphones, a potted green plant. The wooden desk is also visible. Natural imperfect arrangement and real material texture, wide field of view, sufficient focus across scene for object recognition. No people, logos, watermarks or readable words, no labels or infographic elements.",
+      "file": "images/01-office-desk.png",
+      "synthetic": true,
+      "annotation": {
+        "reviewer": "Codex visual inspection",
+        "humanReviewed": false,
+        "source": "Actual generated pixels inspected before model evaluation"
+      },
+      "conditions": [
+        "indoor",
+        "daylight",
+        "ten-distinct-primary-types",
+        "dense-scene"
+      ],
+      "expectedObjects": [
+        {
+          "label": "显示器",
+          "aliases": [
+            "电脑显示器",
+            "显示屏",
+            "电脑屏幕",
+            "屏幕"
+          ]
+        },
+        {
+          "label": "键盘",
+          "aliases": [
+            "电脑键盘"
+          ]
+        },
+        {
+          "label": "鼠标",
+          "aliases": [
+            "电脑鼠标"
+          ]
+        },
+        {
+          "label": "手机",
+          "aliases": [
+            "智能手机"
+          ]
+        },
+        {
+          "label": "杯子",
+          "aliases": [
+            "马克杯",
+            "陶瓷杯",
+            "咖啡杯"
+          ]
+        },
+        {
+          "label": "书",
+          "aliases": [
+            "书本",
+            "图书"
+          ]
+        },
+        {
+          "label": "圆珠笔",
+          "aliases": [
+            "笔"
+          ]
+        },
+        {
+          "label": "台灯",
+          "aliases": [
+            "桌灯"
+          ]
+        },
+        {
+          "label": "耳机",
+          "aliases": [
+            "头戴式耳机"
+          ]
+        },
+        {
+          "label": "盆栽",
+          "aliases": [
+            "盆栽植物",
+            "绿植"
+          ]
+        }
+      ],
+      "acceptableBackground": [
+        {
+          "label": "书桌",
+          "aliases": [
+            "桌子",
+            "办公桌"
+          ]
+        },
+        {
+          "label": "窗户",
+          "aliases": [
+            "窗"
+          ]
+        },
+        {
+          "label": "墙壁",
+          "aliases": [
+            "墙"
+          ]
+        },
+        {
+          "label": "椅子",
+          "aliases": [
+            "办公椅"
+          ]
+        },
+        {
+          "label": "花盆",
+          "aliases": []
+        }
+      ],
+      "notes": "图中键盘有细小键帽符号，未作为文字识别目标。主要目标10类，桌子等背景不纳入必召回分母。",
+      "image": {
+        "width": 1536,
+        "height": 1024,
+        "bytes": 2453298,
+        "sha256": "9b29e98b052dc558c4676652e7f2e087e9bd9b68f126ea2d382e82e1aa344a59"
+      }
+    },
+    {
+      "id": "02-kitchen-counter",
+      "prompt": "Use case: photorealistic-natural. Asset type: synthetic visual recognition evaluation photo. Generate one realistic landscape photo, a continuous view of a clean ordinary kitchen counter, first-person viewpoint angled down, soft daylight, not a collage. Main visible objects: a stainless steel electric kettle, a wooden cutting board, a kitchen knife resting safely flat, a red tomato, a whole carrot, an egg, a ceramic bowl, a clear drinking glass. All eight kinds individually recognizable at natural size, nearby sink and cabinets allowed as context. Natural material textures, slight everyday irregularity, documentary rather than advertising style. No people, logos, packaging text, labels, watermarks or readable words.",
+      "file": "images/02-kitchen-counter.png",
+      "synthetic": true,
+      "annotation": {
+        "reviewer": "Codex visual inspection",
+        "humanReviewed": false,
+        "source": "Actual generated pixels inspected before model evaluation"
+      },
+      "conditions": [
+        "indoor",
+        "daylight",
+        "reflective-metal",
+        "transparent-glass"
+      ],
+      "expectedObjects": [
+        {
+          "label": "电热水壶",
+          "aliases": [
+            "电水壶",
+            "水壶",
+            "烧水壶"
+          ]
+        },
+        {
+          "label": "砧板",
+          "aliases": [
+            "菜板",
+            "切菜板"
+          ]
+        },
+        {
+          "label": "菜刀",
+          "aliases": [
+            "厨房刀",
+            "刀"
+          ]
+        },
+        {
+          "label": "番茄",
+          "aliases": [
+            "西红柿"
+          ]
+        },
+        {
+          "label": "胡萝卜",
+          "aliases": [
+            "红萝卜"
+          ]
+        },
+        {
+          "label": "鸡蛋",
+          "aliases": [
+            "蛋"
+          ]
+        },
+        {
+          "label": "碗",
+          "aliases": [
+            "饭碗"
+          ]
+        },
+        {
+          "label": "玻璃杯",
+          "aliases": [
+            "水杯",
+            "杯子"
+          ]
+        }
+      ],
+      "acceptableBackground": [
+        {
+          "label": "水槽",
+          "aliases": [
+            "洗碗池",
+            "洗菜池"
+          ]
+        },
+        {
+          "label": "盆栽",
+          "aliases": [
+            "绿植",
+            "植物"
+          ]
+        },
+        {
+          "label": "花盆",
+          "aliases": []
+        },
+        {
+          "label": "灶台",
+          "aliases": [
+            "电磁炉",
+            "炉灶"
+          ]
+        },
+        {
+          "label": "台面",
+          "aliases": [
+            "厨房台面"
+          ]
+        },
+        {
+          "label": "橱柜",
+          "aliases": [
+            "柜子"
+          ]
+        },
+        {
+          "label": "墙壁",
+          "aliases": [
+            "墙"
+          ]
+        }
+      ],
+      "image": {
+        "width": 1448,
+        "height": 1086,
+        "bytes": 2514829,
+        "sha256": "f9e30ce68069b3b9754fc4399e4d08515a6e159d26fd44b332e0918e5f3ec429"
+      }
+    },
+    {
+      "id": "03-bathroom-sink",
+      "prompt": "Use case: photorealistic-natural. Asset type: synthetic visual recognition evaluation photo. Generate one realistic landscape photograph of an everyday bathroom washbasin seen at eye level angled downward, soft bright bathroom light, a single continuous scene not a collage. Main objects clearly visible: white ceramic sink, chrome faucet, upright toothbrush in a simple open tumbler, toothpaste tube with completely blank packaging, pump bottle of hand soap with no label, folded hand towel, tissue box with one tissue emerging, black comb, drinking tumbler holding the toothbrush. Distinct silhouettes and useful spacing, real texture and natural shadows. A cropped mirror may be in background but must not show any person. No logos, text, watermarks or labels.",
+      "file": "images/03-bathroom-sink.png",
+      "synthetic": true,
+      "annotation": {
+        "reviewer": "Codex visual inspection",
+        "humanReviewed": false,
+        "source": "Actual generated pixels inspected before model evaluation"
+      },
+      "conditions": [
+        "indoor",
+        "bathroom",
+        "reflective-metal",
+        "transparent-glass",
+        "unlabelled-container-ambiguity"
+      ],
+      "expectedObjects": [
+        {
+          "label": "洗手盆",
+          "aliases": [
+            "洗脸盆",
+            "洗手池",
+            "洗面盆",
+            "面盆"
+          ]
+        },
+        {
+          "label": "水龙头",
+          "aliases": [
+            "龙头"
+          ]
+        },
+        {
+          "label": "牙刷",
+          "aliases": []
+        },
+        {
+          "label": "软管",
+          "aliases": [
+            "膏体软管",
+            "牙膏管",
+            "牙膏"
+          ]
+        },
+        {
+          "label": "按压瓶",
+          "aliases": [
+            "泵瓶",
+            "洗手液瓶",
+            "洗手液",
+            "皂液器"
+          ]
+        },
+        {
+          "label": "毛巾",
+          "aliases": [
+            "手巾"
+          ]
+        },
+        {
+          "label": "纸巾盒",
+          "aliases": [
+            "抽纸盒",
+            "纸巾",
+            "抽纸"
+          ]
+        },
+        {
+          "label": "梳子",
+          "aliases": []
+        },
+        {
+          "label": "玻璃杯",
+          "aliases": [
+            "杯子",
+            "漱口杯",
+            "牙刷杯"
+          ]
+        }
+      ],
+      "acceptableBackground": [
+        {
+          "label": "镜子",
+          "aliases": [
+            "镜面"
+          ]
+        },
+        {
+          "label": "盆栽",
+          "aliases": [
+            "绿植",
+            "植物"
+          ]
+        },
+        {
+          "label": "花盆",
+          "aliases": []
+        },
+        {
+          "label": "台面",
+          "aliases": [
+            "洗手台"
+          ]
+        },
+        {
+          "label": "墙壁",
+          "aliases": [
+            "墙"
+          ]
+        },
+        {
+          "label": "柜子",
+          "aliases": [
+            "浴室柜"
+          ]
+        }
+      ],
+      "notes": "无标签软管/按压瓶的内部内容无法仅凭图确认；牙膏、洗手液仅为场景常见用途别名，不表示内容已被验证。",
+      "image": {
+        "width": 1448,
+        "height": 1086,
+        "bytes": 2085614,
+        "sha256": "e6a82dfe418be53e71f348899cb64c9e0f3e2d1ff32542d9797772defa923acf"
+      }
+    },
+    {
+      "id": "04-living-room",
+      "prompt": "Use case: photorealistic-natural. Asset type: synthetic object recognition evaluation photo. One realistic landscape photograph, single continuous ordinary living room interior viewed from the doorway at human eye height, not a collage. Clearly visible main object types: a fabric sofa, a cushion on the sofa, a low wooden coffee table, television with blank dark screen, remote control on the near edge of the coffee table, a ceramic vase, a closed blank-cover book, a floor lamp, a woven rug. Medium wide view with enough sharp detail for these objects to be recognizable, gentle natural daylight, realistic shadows and wear. No people, faces, pets, logos, readable words, labels, watermarks or artwork text.",
+      "file": "images/04-living-room.png",
+      "synthetic": true,
+      "annotation": {
+        "reviewer": "Codex visual inspection",
+        "humanReviewed": false,
+        "source": "Actual generated pixels inspected before model evaluation"
+      },
+      "conditions": [
+        "indoor",
+        "daylight",
+        "room-scale",
+        "small-object-remote"
+      ],
+      "expectedObjects": [
+        {
+          "label": "沙发",
+          "aliases": []
+        },
+        {
+          "label": "靠垫",
+          "aliases": [
+            "抱枕",
+            "靠枕",
+            "垫子"
+          ]
+        },
+        {
+          "label": "茶几",
+          "aliases": [
+            "咖啡桌",
+            "桌子"
+          ]
+        },
+        {
+          "label": "电视",
+          "aliases": [
+            "电视机",
+            "电视屏幕"
+          ]
+        },
+        {
+          "label": "遥控器",
+          "aliases": []
+        },
+        {
+          "label": "花瓶",
+          "aliases": []
+        },
+        {
+          "label": "书",
+          "aliases": [
+            "书本",
+            "图书"
+          ]
+        },
+        {
+          "label": "落地灯",
+          "aliases": [
+            "灯"
+          ]
+        },
+        {
+          "label": "地毯",
+          "aliases": []
+        }
+      ],
+      "acceptableBackground": [
+        {
+          "label": "窗户",
+          "aliases": [
+            "窗"
+          ]
+        },
+        {
+          "label": "窗帘",
+          "aliases": []
+        },
+        {
+          "label": "电视柜",
+          "aliases": [
+            "柜子"
+          ]
+        },
+        {
+          "label": "盆栽",
+          "aliases": [
+            "盆栽植物",
+            "绿植",
+            "植物"
+          ]
+        },
+        {
+          "label": "花盆",
+          "aliases": []
+        },
+        {
+          "label": "毯子",
+          "aliases": [
+            "毛毯"
+          ]
+        },
+        {
+          "label": "门",
+          "aliases": [
+            "门框"
+          ]
+        },
+        {
+          "label": "门把手",
+          "aliases": [
+            "门把"
+          ]
+        },
+        {
+          "label": "地板",
+          "aliases": [
+            "木地板"
+          ]
+        },
+        {
+          "label": "墙壁",
+          "aliases": [
+            "墙"
+          ]
+        },
+        {
+          "label": "碗",
+          "aliases": []
+        }
+      ],
+      "notes": "生成书脊含很小的不可可靠辨认纹理，未作为文字目标。",
+      "image": {
+        "width": 1536,
+        "height": 1024,
+        "bytes": 2656686,
+        "sha256": "b6c1a1eed9d600db608d41bcf9c3d4e77d44f4c7229434ae100edd46145bdb11"
+      }
+    },
+    {
+      "id": "05-quiet-street",
+      "prompt": "Use case: photorealistic-natural. Asset type: synthetic object recognition evaluation photo. One realistic landscape street photograph from pedestrian eye level on an empty small neighborhood sidewalk during cloudy daylight. A single continuous scene, not a collage. Clearly visible objects at moderate distance: one parked generic car with no visible plate characters or badge, a bicycle leaning against a fence, a wooden park bench, a street lamp, a cylindrical rubbish bin, a leafy tree, a traffic light with ordinary colored lamps and no text, and a closed umbrella leaning against the bench. Buildings and pavement provide ordinary street context. All main objects should be distinct enough to identify without magnification. No people, faces, logos, legible shop signs, road text or watermark.",
+      "file": "images/05-quiet-street.png",
+      "synthetic": true,
+      "annotation": {
+        "reviewer": "Codex visual inspection",
+        "humanReviewed": false,
+        "source": "Actual generated pixels inspected before model evaluation"
+      },
+      "conditions": [
+        "outdoor",
+        "overcast",
+        "wide-view",
+        "multiple-depths"
+      ],
+      "expectedObjects": [
+        {
+          "label": "汽车",
+          "aliases": [
+            "车",
+            "轿车"
+          ]
+        },
+        {
+          "label": "自行车",
+          "aliases": [
+            "脚踏车",
+            "单车"
+          ]
+        },
+        {
+          "label": "长椅",
+          "aliases": [
+            "长凳",
+            "椅子"
+          ]
+        },
+        {
+          "label": "路灯",
+          "aliases": [
+            "街灯"
+          ]
+        },
+        {
+          "label": "垃圾桶",
+          "aliases": [
+            "垃圾箱"
+          ]
+        },
+        {
+          "label": "树",
+          "aliases": [
+            "树木",
+            "大树"
+          ]
+        },
+        {
+          "label": "交通信号灯",
+          "aliases": [
+            "红绿灯",
+            "信号灯"
+          ]
+        },
+        {
+          "label": "雨伞",
+          "aliases": [
+            "伞"
+          ]
+        }
+      ],
+      "acceptableBackground": [
+        {
+          "label": "栏杆",
+          "aliases": [
+            "栅栏",
+            "围栏"
+          ]
+        },
+        {
+          "label": "房屋",
+          "aliases": [
+            "房子",
+            "建筑",
+            "楼房"
+          ]
+        },
+        {
+          "label": "人行道",
+          "aliases": [
+            "路面",
+            "道路",
+            "石板路"
+          ]
+        },
+        {
+          "label": "窗户",
+          "aliases": [
+            "窗"
+          ]
+        },
+        {
+          "label": "墙壁",
+          "aliases": [
+            "围墙",
+            "墙"
+          ]
+        },
+        {
+          "label": "灌木",
+          "aliases": [
+            "绿植",
+            "植物"
+          ]
+        },
+        {
+          "label": "树叶",
+          "aliases": [
+            "叶子"
+          ]
+        },
+        {
+          "label": "天空",
+          "aliases": []
+        }
+      ],
+      "image": {
+        "width": 1448,
+        "height": 1086,
+        "bytes": 3128246,
+        "sha256": "2efa91c1cdd4667ab1463080d9f31b919f5d2b0de20af578a1c725b454446a2c"
+      }
+    },
+    {
+      "id": "06-garden-bench",
+      "prompt": "Use case: photorealistic-natural. Asset type: synthetic object recognition evaluation photo. Generate one real-looking landscape photograph of a small garden potting area viewed slightly from above at human eye height. Single continuous scene, no collage. A plain wooden workbench has an empty terracotta flowerpot, a metal watering can, a small hand trowel, a pair of gardening gloves, pruning shears, and a coil of green garden hose; a potted flowering plant sits at its far end, with soil and leafy foliage in the background. Objects clearly separated, naturally arranged, recognizable and well focused. Soft outdoor daylight, natural dirt and material textures. No people, readable words, brand names, labels, logos or watermark.",
+      "file": "images/06-garden-bench.png",
+      "synthetic": true,
+      "annotation": {
+        "reviewer": "Codex visual inspection",
+        "humanReviewed": false,
+        "source": "Actual generated pixels inspected before model evaluation"
+      },
+      "conditions": [
+        "outdoor",
+        "daylight",
+        "garden",
+        "soil-texture"
+      ],
+      "expectedObjects": [
+        {
+          "label": "洒水壶",
+          "aliases": [
+            "浇水壶",
+            "喷壶",
+            "水壶"
+          ]
+        },
+        {
+          "label": "花盆",
+          "aliases": [
+            "陶盆"
+          ]
+        },
+        {
+          "label": "铲子",
+          "aliases": [
+            "园艺铲",
+            "小铲子",
+            "手铲"
+          ]
+        },
+        {
+          "label": "手套",
+          "aliases": [
+            "园艺手套"
+          ]
+        },
+        {
+          "label": "修枝剪",
+          "aliases": [
+            "园艺剪",
+            "剪刀"
+          ]
+        },
+        {
+          "label": "水管",
+          "aliases": [
+            "软管",
+            "花园水管"
+          ]
+        },
+        {
+          "label": "花",
+          "aliases": [
+            "花朵",
+            "盆栽花",
+            "盆栽",
+            "开花植物"
+          ]
+        }
+      ],
+      "acceptableBackground": [
+        {
+          "label": "工作台",
+          "aliases": [
+            "桌子",
+            "木桌"
+          ]
+        },
+        {
+          "label": "水桶",
+          "aliases": [
+            "桶",
+            "铁桶"
+          ]
+        },
+        {
+          "label": "木箱",
+          "aliases": [
+            "箱子"
+          ]
+        },
+        {
+          "label": "植物",
+          "aliases": [
+            "绿植",
+            "叶子",
+            "树叶"
+          ]
+        },
+        {
+          "label": "土壤",
+          "aliases": [
+            "泥土",
+            "土"
+          ]
+        }
+      ],
+      "image": {
+        "width": 1448,
+        "height": 1086,
+        "bytes": 3123988,
+        "sha256": "dfd5ecd88fc0be7a4be67f00e6cd67506cce024885377ce4aa6c94bfb710810d"
+      }
+    },
+    {
+      "id": "07-workbench",
+      "prompt": "Use case: photorealistic-natural. Asset type: synthetic object recognition evaluation photo. One realistic landscape photograph, single continuous view of an ordinary home repair workbench from standing eye height slightly angled down. Eight distinct main tool/object types clearly visible and separated: claw hammer, screwdriver, adjustable wrench, pliers, metal scissors, retractable tape measure, roll of electrical tape, a small open wooden box holding several screws. Natural mildly used surfaces and a neutral workshop background, diffuse daylight, sharp recognizable silhouettes. No people, hands, logos, watermarks, packaging text, text overlays or collage. Minimal unavoidable scale markings on tape measure permitted, no readable brand.",
+      "file": "images/07-workbench.png",
+      "synthetic": true,
+      "annotation": {
+        "reviewer": "Codex visual inspection",
+        "humanReviewed": false,
+        "source": "Actual generated pixels inspected before model evaluation"
+      },
+      "conditions": [
+        "indoor",
+        "workshop",
+        "daylight",
+        "similar-metal-tools"
+      ],
+      "expectedObjects": [
+        {
+          "label": "锤子",
+          "aliases": [
+            "铁锤",
+            "羊角锤"
+          ]
+        },
+        {
+          "label": "螺丝刀",
+          "aliases": [
+            "起子",
+            "改锥"
+          ]
+        },
+        {
+          "label": "扳手",
+          "aliases": [
+            "活动扳手"
+          ]
+        },
+        {
+          "label": "钳子",
+          "aliases": [
+            "老虎钳"
+          ]
+        },
+        {
+          "label": "剪刀",
+          "aliases": []
+        },
+        {
+          "label": "卷尺",
+          "aliases": [
+            "尺子"
+          ]
+        },
+        {
+          "label": "胶带",
+          "aliases": [
+            "电工胶带",
+            "绝缘胶带"
+          ]
+        },
+        {
+          "label": "木盒",
+          "aliases": [
+            "盒子",
+            "箱子"
+          ]
+        },
+        {
+          "label": "螺丝",
+          "aliases": [
+            "螺钉"
+          ]
+        }
+      ],
+      "acceptableBackground": [
+        {
+          "label": "工作台",
+          "aliases": [
+            "桌子",
+            "木桌"
+          ]
+        },
+        {
+          "label": "金属桶",
+          "aliases": [
+            "桶",
+            "铁桶"
+          ]
+        },
+        {
+          "label": "洞洞板",
+          "aliases": [
+            "工具板",
+            "挂板"
+          ]
+        },
+        {
+          "label": "柜子",
+          "aliases": [
+            "工具柜"
+          ]
+        }
+      ],
+      "notes": "卷尺带有可见刻度数字；该图用于物体识别，不用于 OCR。",
+      "image": {
+        "width": 1448,
+        "height": 1086,
+        "bytes": 2946193,
+        "sha256": "abafd44989c579b15026e8d8a28a8a4db3be0f04ee752082343f7056f282988b"
+      }
+    },
+    {
+      "id": "08-travel-items",
+      "prompt": "Use case: photorealistic-natural. Asset type: synthetic object recognition evaluation photo. Generate one realistic landscape photo of a travel packing scene on a plain wooden table seen diagonally from above, single continuous scene not a collage. Main objects: a partly open fabric backpack, sunglasses, a reusable metal water bottle, a key ring with keys, a plain wallet, a compact folded umbrella, a small black power bank with a visible USB socket and a short charging cable alongside it, and a closed plain notebook. Each object separately recognizable, natural spacing and realistic texture, daylight from side window. No people, logos, labels, printed words, maps, tickets, watermark or illustrated icons.",
+      "file": "images/08-travel-items.png",
+      "synthetic": true,
+      "annotation": {
+        "reviewer": "Codex visual inspection",
+        "humanReviewed": false,
+        "source": "Actual generated pixels inspected before model evaluation"
+      },
+      "conditions": [
+        "indoor",
+        "daylight",
+        "travel",
+        "small-object-cable"
+      ],
+      "expectedObjects": [
+        {
+          "label": "背包",
+          "aliases": [
+            "双肩包",
+            "旅行包",
+            "包"
+          ]
+        },
+        {
+          "label": "太阳镜",
+          "aliases": [
+            "墨镜"
+          ]
+        },
+        {
+          "label": "保温杯",
+          "aliases": [
+            "水瓶",
+            "保温瓶",
+            "水壶",
+            "金属水瓶"
+          ]
+        },
+        {
+          "label": "钥匙",
+          "aliases": [
+            "钥匙串",
+            "钥匙圈"
+          ]
+        },
+        {
+          "label": "钱包",
+          "aliases": [
+            "皮夹"
+          ]
+        },
+        {
+          "label": "雨伞",
+          "aliases": [
+            "折叠伞",
+            "伞"
+          ]
+        },
+        {
+          "label": "充电宝",
+          "aliases": [
+            "移动电源"
+          ]
+        },
+        {
+          "label": "充电线",
+          "aliases": [
+            "数据线",
+            "USB线",
+            "电线"
+          ]
+        },
+        {
+          "label": "笔记本",
+          "aliases": [
+            "记事本",
+            "本子",
+            "手账本"
+          ]
+        }
+      ],
+      "acceptableBackground": [
+        {
+          "label": "桌子",
+          "aliases": [
+            "木桌",
+            "餐桌"
+          ]
+        },
+        {
+          "label": "椅子",
+          "aliases": [
+            "餐椅"
+          ]
+        },
+        {
+          "label": "窗户",
+          "aliases": [
+            "窗"
+          ]
+        },
+        {
+          "label": "盆栽",
+          "aliases": [
+            "绿植",
+            "植物"
+          ]
+        },
+        {
+          "label": "花盆",
+          "aliases": []
+        },
+        {
+          "label": "墙壁",
+          "aliases": [
+            "墙"
+          ]
+        }
+      ],
+      "image": {
+        "width": 1448,
+        "height": 1086,
+        "bytes": 2623796,
+        "sha256": "eba1cd79c4bffcef9e2931b05f59b5e262aa8a7ff8f783e60ff56b62816f9047"
+      }
+    },
+    {
+      "id": "09-low-light-bedroom",
+      "prompt": "Use case: photorealistic-natural. Asset type: synthetic object recognition evaluation photo. One real-looking landscape photograph from eye level looking down at a bedside area at night, single continuous scene not a collage. Dim but legible warm light from a small bedside lamp, visible sensor grain and gently soft shadow areas as in a wearable camera, do not make objects completely black. On and near the bedside table: an illuminated table lamp, smartphone with dark screen, a pair of eyeglasses, a clear glass of water, a closed blank-cover book, an analog alarm clock with a plain face, and a folded soft scarf. A bed edge and pillow in background. Seven main object types recognizable despite low light. No people, logos, labels, readable sentences or watermark.",
+      "file": "images/09-low-light-bedroom.png",
+      "synthetic": true,
+      "annotation": {
+        "reviewer": "Codex visual inspection",
+        "humanReviewed": false,
+        "source": "Actual generated pixels inspected before model evaluation"
+      },
+      "conditions": [
+        "indoor",
+        "low-light",
+        "warm-light",
+        "sensor-grain",
+        "night"
+      ],
+      "expectedObjects": [
+        {
+          "label": "台灯",
+          "aliases": [
+            "床头灯",
+            "灯"
+          ]
+        },
+        {
+          "label": "手机",
+          "aliases": [
+            "智能手机"
+          ]
+        },
+        {
+          "label": "眼镜",
+          "aliases": [
+            "框架眼镜"
+          ]
+        },
+        {
+          "label": "玻璃杯",
+          "aliases": [
+            "水杯",
+            "杯子"
+          ]
+        },
+        {
+          "label": "书",
+          "aliases": [
+            "书本",
+            "图书"
+          ]
+        },
+        {
+          "label": "闹钟",
+          "aliases": [
+            "时钟",
+            "钟"
+          ]
+        },
+        {
+          "label": "围巾",
+          "aliases": [
+            "披肩"
+          ]
+        }
+      ],
+      "acceptableBackground": [
+        {
+          "label": "床头柜",
+          "aliases": [
+            "床边桌",
+            "桌子",
+            "柜子"
+          ]
+        },
+        {
+          "label": "床",
+          "aliases": []
+        },
+        {
+          "label": "枕头",
+          "aliases": [
+            "靠枕"
+          ]
+        },
+        {
+          "label": "被子",
+          "aliases": [
+            "床单",
+            "床上用品"
+          ]
+        },
+        {
+          "label": "墙壁",
+          "aliases": [
+            "墙"
+          ]
+        }
+      ],
+      "notes": "闹钟具有正常数字刻度，不作为文字识别目标。暗光仍保留足够细节，只覆盖有限暗光条件。",
+      "image": {
+        "width": 1448,
+        "height": 1086,
+        "bytes": 2130995,
+        "sha256": "e2ee4129c0a99c0a2a97e7a6d17a179e756800efff491bb8ae947ec5dda5ad76"
+      }
+    },
+    {
+      "id": "10-occluded-similar-objects",
+      "prompt": "Use case: photorealistic-natural. Asset type: synthetic object recognition evaluation photo. Generate one realistic landscape photo, single continuous dining table scene from seated eye height angled downward, not a collage. Test partial occlusion and similar-shaped objects: a white ceramic mug with visible handle, a transparent drinking glass, a plain aluminum beverage can with visible pull tab, and a plain plastic water bottle with screw cap are adjacent but distinct. Also include a spoon, a metal fork, a small plate, a pear, and an apple. The pear partly overlaps the apple but both remain recognizable; the spoon is partly under the plate with bowl and part of handle visible; the fork lies clearly exposed. Natural size proportions and casual clutter, daylight, focus across all main objects. Do not hide more than a third of any main object. No people, labels, logos, packaging words or watermark.",
+      "file": "images/10-occluded-similar-objects.png",
+      "synthetic": true,
+      "annotation": {
+        "reviewer": "Codex visual inspection",
+        "humanReviewed": false,
+        "source": "Actual generated pixels inspected before model evaluation"
+      },
+      "conditions": [
+        "indoor",
+        "daylight",
+        "partial-occlusion",
+        "similar-containers",
+        "transparent-and-reflective"
+      ],
+      "expectedObjects": [
+        {
+          "label": "马克杯",
+          "aliases": [
+            "陶瓷杯",
+            "带把杯"
+          ]
+        },
+        {
+          "label": "玻璃杯",
+          "aliases": [
+            "水杯",
+            "杯子"
+          ]
+        },
+        {
+          "label": "易拉罐",
+          "aliases": [
+            "饮料罐",
+            "铝罐",
+            "罐子"
+          ]
+        },
+        {
+          "label": "塑料水瓶",
+          "aliases": [
+            "矿泉水瓶",
+            "塑料瓶",
+            "水瓶",
+            "瓶装水"
+          ]
+        },
+        {
+          "label": "勺子",
+          "aliases": [
+            "汤匙",
+            "匙"
+          ]
+        },
+        {
+          "label": "叉子",
+          "aliases": [
+            "餐叉"
+          ]
+        },
+        {
+          "label": "盘子",
+          "aliases": [
+            "餐盘",
+            "碟子"
+          ]
+        },
+        {
+          "label": "梨",
+          "aliases": [
+            "梨子",
+            "西洋梨"
+          ]
+        },
+        {
+          "label": "苹果",
+          "aliases": []
+        }
+      ],
+      "acceptableBackground": [
+        {
+          "label": "桌子",
+          "aliases": [
+            "餐桌",
+            "木桌"
+          ]
+        },
+        {
+          "label": "椅子",
+          "aliases": [
+            "餐椅"
+          ]
+        },
+        {
+          "label": "碗",
+          "aliases": []
+        },
+        {
+          "label": "餐巾",
+          "aliases": [
+            "餐布",
+            "毛巾",
+            "布"
+          ]
+        },
+        {
+          "label": "盆栽",
+          "aliases": [
+            "绿植",
+            "植物"
+          ]
+        },
+        {
+          "label": "花盆",
+          "aliases": []
+        },
+        {
+          "label": "窗户",
+          "aliases": [
+            "窗"
+          ]
+        },
+        {
+          "label": "墙壁",
+          "aliases": [
+            "墙"
+          ]
+        }
+      ],
+      "notes": "梨遮住部分苹果，勺柄部分被盘子遮住，实际均可辨认。马克杯与玻璃杯分开计类；泛称“杯子”只应匹配一个目标，不能一条预测同时算两个命中。",
+      "image": {
+        "width": 1448,
+        "height": 1086,
+        "bytes": 2433903,
+        "sha256": "d2d5fb175311c7f6be39c1136fc66079a29dfee22531a17cb0c32cc244bc6706"
+      }
+    }
+  ]
+}

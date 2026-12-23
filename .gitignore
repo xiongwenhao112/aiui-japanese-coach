@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+.aix/
+*.aix
+*.log
+.DS_Store
+/dictionary-source/
+/output/

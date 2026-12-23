@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>目で学ぶ · 加载动效选型</title>
+  <style>
+    :root {color-scheme:dark;--accent:#a3e7a7;--muted:#8b9990;--line:#26332b;font-family:Inter,"PingFang SC","Microsoft YaHei",sans-serif;background:#101512;color:#e5ece6;}
+    * {box-sizing:border-box;} body {margin:0;} button,a,input {font:inherit;} button,a {touch-action:manipulation;} button {cursor:pointer;}
+    button:focus-visible,a:focus-visible {outline:2px solid var(--accent);outline-offset:4px;}
+    .wrap {max-width:1088px;margin:auto;padding:38px 32px 48px;}
+    .eyebrow {margin:0 0 14px;color:var(--accent);font-size:11px;letter-spacing:2px;display:flex;align-items:center;gap:10px;}
+    .brand-mark {width:18px;height:18px;border:1px solid #81ad86;border-radius:4px;display:inline-block;}
+    h1 {font-size:30px;line-height:1.3;letter-spacing:-.8px;font-weight:550;margin:0 0 12px;}
+    .intro {font-size:14px;line-height:1.8;color:#a3afa6;margin:0;}
+    .top {display:flex;justify-content:space-between;gap:20px;align-items:end;}
+    .tag {flex-shrink:0;color:#8d9c92;font-size:11px;border:1px solid var(--line);border-radius:20px;padding:8px 12px;}
+    .toolbar {display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:28px 0 26px;padding:14px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+    .toolbar-label {font-size:12px;color:var(--muted);margin-right:10px;}
+    button {background:transparent;color:#bcc9c0;border:1px solid #344239;padding:8px 13px;border-radius:5px;font-size:12px;line-height:18px;}
+    button:hover {background:#1b261f;border-color:#6d8a74;}
+    button.active {background:#203528;color:#c0f7c6;border-color:#52785a;}
+    #view-status {margin-left:auto;color:#829387;font-size:12px;}
+    .grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:30px 24px;}
+    .option {min-width:0;}
+    .option-head {display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;gap:12px;}
+    .name {display:flex;align-items:center;gap:10px;} .number {color:#7f9788;font:12px ui-monospace,monospace;border:1px solid #344239;border-radius:4px;width:25px;height:25px;display:grid;place-items:center;}
+    h2 {font-size:16px;font-weight:500;margin:0;} .badge {font-size:10px;color:#b4d8b9;border:1px solid #38503e;border-radius:3px;padding:2px 5px;}
+    .focus {font-size:11px;padding:4px 8px;border-color:transparent;color:#8eaa97;}
+    .display {width:100%;aspect-ratio:480/352;overflow:hidden;border:1px solid #2c3b31;border-radius:9px;background:black;position:relative;}
+    iframe {position:absolute;left:0;top:0;width:480px;height:352px;border:0;transform-origin:top left;display:block;background:#000;}
+    .caption {margin:12px 0 0;font-size:12px;color:#9daa9f;line-height:1.8;} .tempo {font:10px ui-monospace,monospace;color:#6e8475;float:right;margin-left:8px;}
+    .note {margin:28px 0 0;padding-top:18px;border-top:1px solid var(--line);color:#7e9083;font-size:12px;line-height:1.8;}
+    .note strong {font-weight:400;color:#b9cfbd;}
+    .single .option:not(.selected) {display:none;} .single {grid-template-columns:minmax(0,640px);justify-content:center;}
+    @media(max-width:740px) {.wrap{padding:24px 18px}.grid{grid-template-columns:1fr}.tag{display:none}h1{font-size:26px}#view-status{margin-left:0;width:100%;padding-top:4px}.top{display:block}.tempo{float:none;display:block;margin:3px 0 0}}
+    @media(prefers-reduced-motion:reduce) {html{scroll-behavior:auto}}
+  </style>
+</head>
+<body>
+<main class="wrap">
+  <div class="top"><div><p class="eyebrow"><span class="brand-mark"></span>目で学ぶ / MOTION STUDY</p><h1>等待，也可以轻一点。</h1><p class="intro">四种加载动效，同一套文案与进度。看看哪一种，更适合戴在眼前。</p></div><span class="tag">Rokid · 单绿显示</span></div>
+  <div class="toolbar" aria-label="预览控制"><span class="toolbar-label">同步预览</span><button id="pause">暂停动画</button><button data-key="KeyR" class="progress-mode active">固定 4/8</button><button data-key="KeyD" class="progress-mode">演示进度</button><button data-key="KeyU" class="progress-mode">数量未知</button><button id="all" hidden>返回四款对比</button><span id="view-status" role="status">演示数据 · 未连接识别服务</span></div>
+  <section class="grid" aria-label="四种加载动画方案">
+    <article class="option" data-variant="cards"><div class="option-head"><div class="name"><span class="number">A</span><h2>词卡呼吸</h2></div><button class="focus">单独看 ↗</button></div><div class="display"><iframe title="A 词卡呼吸动画" src="/variant?style=cards"></iframe></div><p class="caption">三张小词卡依次微亮、轻轻上浮。<span class="tempo">5.4 s / LOOP</span></p></article>
+    <article class="option" data-variant="scan"><div class="option-head"><div class="name"><span class="number">B</span><h2>取景扫描</h2><span class="badge">已采用</span></div><button class="focus">单独看 ↗</button></div><div class="display"><iframe title="B 取景扫描动画" src="/variant?style=scan"></iframe></div><p class="caption">细线在小取景框中缓慢往返，更贴合拍照。<span class="tempo">4.8 s / LOOP</span></p></article>
+    <article class="option" data-variant="orbit"><div class="option-head"><div class="name"><span class="number">C</span><h2>微光环绕</h2></div><button class="focus">单独看 ↗</button></div><div class="display"><iframe title="C 微光环绕动画" src="/variant?style=orbit"></iframe></div><p class="caption">小光点沿细环缓慢流转，形态简洁。<span class="tempo">4.8 s / LOOP</span></p></article>
+    <article class="option" data-variant="book"><div class="option-head"><div class="name"><span class="number">D</span><h2>书页轻翻</h2></div><button class="focus">单独看 ↗</button></div><div class="display"><iframe title="D 书页轻翻动画" src="/variant?style=book"></iframe></div><p class="caption">线条小书缓慢翻页，更突出日语学习。<span class="tempo">4.8 s / LOOP</span></p></article>
+  </section>
+  <p class="note"><strong>已采用 B：取景扫描。</strong>已应用到日语学习助手 0.6.1 的正式加载页。<br>全部为官方 Ink 0.18.0 实时渲染。这里的 4/8 是选型演示数据，正式应用使用真实加载进度。</p>
+</main>
+<script>
+  const frames=[...document.querySelectorAll('iframe')];
+  const send=code=>frames.forEach(frame=>frame.contentWindow?.postMessage({type:'loading-preview-key',code},location.origin));
+  let paused=false;
+  const pause=document.querySelector('#pause');
+  const setPauseLabel=()=>{pause.textContent=paused?'继续动画':'暂停动画';pause.setAttribute('aria-pressed',String(paused));};
+  pause.addEventListener('click',()=>{paused=!paused;send(paused?'KeyS':'KeyG');setPauseLabel();});
+  document.querySelectorAll('[data-key]').forEach(button=>button.addEventListener('click',()=>{
+    send(button.dataset.key);
+    if(button.dataset.key==='KeyD'){paused=false;setPauseLabel();}
+    document.querySelectorAll('.progress-mode').forEach(item=>item.classList.toggle('active',item===button));
+  }));
+  const grid=document.querySelector('.grid'),all=document.querySelector('#all');
+  document.querySelectorAll('.focus').forEach(button=>button.addEventListener('click',()=>{
+    const card=button.closest('.option');grid.classList.add('single');
+    document.querySelectorAll('.option').forEach(item=>item.classList.toggle('selected',item===card));
+    all.hidden=false;document.querySelector('#view-status').textContent='单独预览 · '+card.querySelector('h2').textContent;
+  }));
+  all.addEventListener('click',()=>{grid.classList.remove('single');all.hidden=true;document.querySelector('#view-status').textContent='演示数据 · 未连接识别服务';});
+  const resize=new ResizeObserver(entries=>entries.forEach(({target})=>{
+    const width=target.clientWidth;target.querySelector('iframe').style.transform=`scale(${width/480})`;
+  }));
+  document.querySelectorAll('.display').forEach(el=>resize.observe(el));
+  // Respect a reduced-motion preference, while still allowing explicit playback.
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches){
+    paused=true;setPauseLabel();frames.forEach(frame=>frame.addEventListener('load',()=>{
+      const timer=setInterval(()=>{if(frame.contentWindow.__LOADING_VIEW__?.isRunning()){clearInterval(timer);frame.contentWindow.postMessage({type:'loading-preview-key',code:'KeyS'},location.origin);}},200);
+      setTimeout(()=>clearInterval(timer),10000);
+    },{once:true}));
+  }
+</script>
+</body>
+</html>

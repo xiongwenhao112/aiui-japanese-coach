@@ -1,0 +1,599 @@
+{
+  "officialRuntime": "Ink 0.18.0",
+  "wordFailure": false,
+  "tenWords": true,
+  "ui": [
+    {
+      "screen": "capture",
+      "phase": "ready",
+      "index": 0,
+      "ready": 0,
+      "total": 0,
+      "audio": "idle",
+      "practiced": 0
+    },
+    {
+      "screen": "capture",
+      "phase": "capturing",
+      "index": 0,
+      "ready": 0,
+      "total": 0,
+      "audio": "idle",
+      "practiced": 0
+    },
+    {
+      "screen": "capture",
+      "phase": "recognizing",
+      "index": 0,
+      "ready": 0,
+      "total": 0,
+      "audio": "idle",
+      "practiced": 0
+    },
+    {
+      "screen": "capture",
+      "phase": "recognizing",
+      "index": 0,
+      "ready": 0,
+      "total": 10,
+      "audio": "idle",
+      "practiced": 0
+    },
+    {
+      "screen": "capture",
+      "phase": "verifying",
+      "index": 0,
+      "ready": 0,
+      "total": 10,
+      "audio": "idle",
+      "practiced": 0
+    },
+    {
+      "screen": "capture",
+      "phase": "verifying",
+      "index": 0,
+      "ready": 2,
+      "total": 10,
+      "audio": "idle",
+      "practiced": 0
+    },
+    {
+      "screen": "capture",
+      "phase": "repairing",
+      "index": 0,
+      "ready": 2,
+      "total": 10,
+      "audio": "idle",
+      "practiced": 0
+    },
+    {
+      "screen": "capture",
+      "phase": "preparing",
+      "index": 0,
+      "ready": 2,
+      "total": 10,
+      "audio": "idle",
+      "practiced": 0
+    },
+    {
+      "screen": "capture",
+      "phase": "preparing",
+      "index": 0,
+      "ready": 3,
+      "total": 10,
+      "audio": "idle",
+      "practiced": 0
+    },
+    {
+      "screen": "capture",
+      "phase": "preparing",
+      "index": 0,
+      "ready": 4,
+      "total": 10,
+      "audio": "idle",
+      "practiced": 0
+    },
+    {
+      "screen": "capture",
+      "phase": "preparing",
+      "index": 0,
+      "ready": 5,
+      "total": 10,
+      "audio": "idle",
+      "practiced": 0
+    },
+    {
+      "screen": "capture",
+      "phase": "preparing",
+      "index": 0,
+      "ready": 6,
+      "total": 10,
+      "audio": "idle",
+      "practiced": 0
+    },
+    {
+      "screen": "capture",
+      "phase": "preparing",
+      "index": 0,
+      "ready": 7,
+      "total": 10,
+      "audio": "idle",
+      "practiced": 0
+    },
+    {
+      "screen": "capture",
+      "phase": "preparing",
+      "index": 0,
+      "ready": 8,
+      "total": 10,
+      "audio": "idle",
+      "practiced": 0
+    },
+    {
+      "screen": "capture",
+      "phase": "preparing",
+      "index": 0,
+      "ready": 9,
+      "total": 10,
+      "audio": "idle",
+      "practiced": 0
+    },
+    {
+      "screen": "cards",
+      "phase": "ready",
+      "index": 0,
+      "ready": 9,
+      "total": 10,
+      "audio": "idle",
+      "practiced": 0
+    },
+    {
+      "screen": "cards",
+      "phase": "ready",
+      "index": 0,
+      "ready": 9,
+      "total": 10,
+      "audio": "starting",
+      "practiced": 0
+    },
+    {
+      "screen": "cards",
+      "phase": "ready",
+      "index": 0,
+      "ready": 9,
+      "total": 10,
+      "audio": "playing",
+      "practiced": 0
+    },
+    {
+      "screen": "cards",
+      "phase": "ready",
+      "index": 0,
+      "ready": 9,
+      "total": 10,
+      "audio": "playing",
+      "practiced": 1
+    },
+    {
+      "screen": "cards",
+      "phase": "ready",
+      "index": 0,
+      "ready": 9,
+      "total": 10,
+      "audio": "idle",
+      "practiced": 1
+    },
+    {
+      "screen": "cards",
+      "phase": "ready",
+      "index": 1,
+      "ready": 9,
+      "total": 10,
+      "audio": "idle",
+      "practiced": 1
+    },
+    {
+      "screen": "cards",
+      "phase": "ready",
+      "index": 2,
+      "ready": 9,
+      "total": 10,
+      "audio": "idle",
+      "practiced": 1
+    },
+    {
+      "screen": "cards",
+      "phase": "ready",
+      "index": 3,
+      "ready": 9,
+      "total": 10,
+      "audio": "idle",
+      "practiced": 1
+    },
+    {
+      "screen": "cards",
+      "phase": "ready",
+      "index": 3,
+      "ready": 9,
+      "total": 10,
+      "audio": "preparing",
+      "practiced": 1
+    },
+    {
+      "screen": "cards",
+      "phase": "ready",
+      "index": 3,
+      "ready": 10,
+      "total": 10,
+      "audio": "preparing",
+      "practiced": 1
+    },
+    {
+      "screen": "cards",
+      "phase": "ready",
+      "index": 3,
+      "ready": 10,
+      "total": 10,
+      "audio": "playing",
+      "practiced": 1
+    },
+    {
+      "screen": "cards",
+      "phase": "ready",
+      "index": 3,
+      "ready": 10,
+      "total": 10,
+      "audio": "playing",
+      "practiced": 2
+    },
+    {
+      "screen": "cards",
+      "phase": "ready",
+      "index": 3,
+      "ready": 10,
+      "total": 10,
+      "audio": "idle",
+      "practiced": 2
+    },
+    {
+      "screen": "cards",
+      "phase": "ready",
+      "index": 4,
+      "ready": 10,
+      "total": 10,
+      "audio": "idle",
+      "practiced": 2
+    },
+    {
+      "screen": "cards",
+      "phase": "ready",
+      "index": 5,
+      "ready": 10,
+      "total": 10,
+      "audio": "idle",
+      "practiced": 2
+    },
+    {
+      "screen": "cards",
+      "phase": "ready",
+      "index": 6,
+      "ready": 10,
+      "total": 10,
+      "audio": "idle",
+      "practiced": 2
+    },
+    {
+      "screen": "cards",
+      "phase": "ready",
+      "index": 7,
+      "ready": 10,
+      "total": 10,
+      "audio": "idle",
+      "practiced": 2
+    },
+    {
+      "screen": "cards",
+      "phase": "ready",
+      "index": 8,
+      "ready": 10,
+      "total": 10,
+      "audio": "idle",
+      "practiced": 2
+    },
+    {
+      "screen": "cards",
+      "phase": "ready",
+      "index": 9,
+      "ready": 10,
+      "total": 10,
+      "audio": "idle",
+      "practiced": 2
+    },
+    {
+      "screen": "cards",
+      "phase": "ready",
+      "index": 9,
+      "ready": 10,
+      "total": 10,
+      "audio": "starting",
+      "practiced": 2
+    },
+    {
+      "screen": "cards",
+      "phase": "ready",
+      "index": 9,
+      "ready": 10,
+      "total": 10,
+      "audio": "playing",
+      "practiced": 2
+    },
+    {
+      "screen": "cards",
+      "phase": "ready",
+      "index": 9,
+      "ready": 10,
+      "total": 10,
+      "audio": "playing",
+      "practiced": 3
+    },
+    {
+      "screen": "cards",
+      "phase": "ready",
+      "index": 9,
+      "ready": 10,
+      "total": 10,
+      "audio": "idle",
+      "practiced": 3
+    },
+    {
+      "screen": "capture",
+      "phase": "ready",
+      "index": 9,
+      "ready": 10,
+      "total": 10,
+      "audio": "idle",
+      "practiced": 3
+    },
+    {
+      "screen": "sources",
+      "phase": "ready",
+      "index": 9,
+      "ready": 10,
+      "total": 10,
+      "audio": "idle",
+      "practiced": 3
+    },
+    {
+      "screen": "capture",
+      "phase": "ready",
+      "index": 9,
+      "ready": 10,
+      "total": 10,
+      "audio": "idle",
+      "practiced": 3
+    },
+    {
+      "screen": "capture",
+      "phase": "ready",
+      "index": 0,
+      "ready": 0,
+      "total": 0,
+      "audio": "idle",
+      "practiced": 0
+    },
+    {
+      "screen": "capture",
+      "phase": "capturing",
+      "index": 0,
+      "ready": 0,
+      "total": 0,
+      "audio": "idle",
+      "practiced": 0
+    },
+    {
+      "screen": "capture",
+      "phase": "ready",
+      "index": 0,
+      "ready": 0,
+      "total": 0,
+      "audio": "idle",
+      "practiced": 0
+    }
+  ],
+  "states": [
+    {
+      "japanese": "本",
+      "reading": "ほん",
+      "dictionaryStatus": "matched",
+      "loadState": "ready",
+      "loadIssue": "",
+      "status": "点选听日语发音",
+      "partOfSpeech": "名词"
+    },
+    {
+      "japanese": "本",
+      "reading": "ほん",
+      "dictionaryStatus": "matched",
+      "loadState": "ready",
+      "loadIssue": "",
+      "status": "已听过 · 点选再听",
+      "partOfSpeech": "名词"
+    },
+    {
+      "japanese": "マグカップ",
+      "reading": "まぐかっぷ",
+      "dictionaryStatus": "matched",
+      "loadState": "ready",
+      "loadIssue": "",
+      "status": "点选听日语发音",
+      "partOfSpeech": "名词"
+    },
+    {
+      "japanese": "りんご",
+      "reading": "りんご",
+      "dictionaryStatus": "matched",
+      "loadState": "ready",
+      "loadIssue": "",
+      "status": "点选听日语发音",
+      "partOfSpeech": "名词"
+    },
+    {
+      "japanese": "スマートフォン",
+      "reading": "すまーとふぉん",
+      "dictionaryStatus": "matched",
+      "loadState": "failed",
+      "loadIssue": "audio",
+      "status": "发音未就绪 · 点选重试",
+      "partOfSpeech": "名词"
+    },
+    {
+      "japanese": "スマートフォン",
+      "reading": "すまーとふぉん",
+      "dictionaryStatus": "matched",
+      "loadState": "loading",
+      "loadIssue": "audio",
+      "status": "发音未就绪 · 点选重试",
+      "partOfSpeech": "名词"
+    },
+    {
+      "japanese": "スマートフォン",
+      "reading": "すまーとふぉん",
+      "dictionaryStatus": "matched",
+      "loadState": "ready",
+      "loadIssue": "",
+      "status": "点选听日语发音",
+      "partOfSpeech": "名词"
+    },
+    {
+      "japanese": "スマートフォン",
+      "reading": "すまーとふぉん",
+      "dictionaryStatus": "matched",
+      "loadState": "ready",
+      "loadIssue": "",
+      "status": "已听过 · 点选再听",
+      "partOfSpeech": "名词"
+    },
+    {
+      "japanese": "鍵",
+      "reading": "かぎ",
+      "dictionaryStatus": "matched",
+      "loadState": "ready",
+      "loadIssue": "",
+      "status": "点选听日语发音",
+      "partOfSpeech": "名词"
+    },
+    {
+      "japanese": "冷蔵庫",
+      "reading": "れいぞうこ",
+      "dictionaryStatus": "matched",
+      "loadState": "ready",
+      "loadIssue": "",
+      "status": "点选听日语发音",
+      "partOfSpeech": "名词"
+    },
+    {
+      "japanese": "鏡",
+      "reading": "かがみ",
+      "dictionaryStatus": "matched",
+      "loadState": "ready",
+      "loadIssue": "",
+      "status": "点选听日语发音",
+      "partOfSpeech": "名词"
+    },
+    {
+      "japanese": "自転車",
+      "reading": "じてんしゃ",
+      "dictionaryStatus": "matched",
+      "loadState": "ready",
+      "loadIssue": "",
+      "status": "点选听日语发音",
+      "partOfSpeech": "名词"
+    },
+    {
+      "japanese": "タオル",
+      "reading": "たおる",
+      "dictionaryStatus": "matched",
+      "loadState": "ready",
+      "loadIssue": "",
+      "status": "点选听日语发音",
+      "partOfSpeech": "名词"
+    },
+    {
+      "japanese": "キーボード",
+      "reading": "きーぼーど",
+      "dictionaryStatus": "matched",
+      "loadState": "ready",
+      "loadIssue": "",
+      "status": "点选听日语发音",
+      "partOfSpeech": "名词"
+    },
+    {
+      "japanese": "キーボード",
+      "reading": "きーぼーど",
+      "dictionaryStatus": "matched",
+      "loadState": "ready",
+      "loadIssue": "",
+      "status": "已听过 · 点选再听",
+      "partOfSpeech": "名词"
+    }
+  ],
+  "requests": [
+    {
+      "text": "マグカップ。",
+      "language": "Japanese"
+    },
+    {
+      "text": "りんご。",
+      "language": "Japanese"
+    },
+    {
+      "text": "スマートフォン。",
+      "language": "Japanese"
+    },
+    {
+      "text": "鍵。",
+      "language": "Japanese"
+    },
+    {
+      "text": "かがみ。",
+      "language": "Japanese"
+    },
+    {
+      "text": "じてんしゃ。",
+      "language": "Japanese"
+    },
+    {
+      "text": "タオル。",
+      "language": "Japanese"
+    },
+    {
+      "text": "れいぞうこ。",
+      "language": "Japanese"
+    },
+    {
+      "text": "スマートフォン。",
+      "language": "Japanese"
+    }
+  ],
+  "completed": 3,
+  "evidence": {
+    "mode": "offline-reviewed-fixture",
+    "realVisionModel": false,
+    "physicalCamera": false,
+    "photoSource": "Ink bundled Blob resource",
+    "photoSha256": "3b45cee1ada9b2d58f345c1033e979236648c8ad5ce07ddf0046edeb822156b4",
+    "imageRequests": 1,
+    "selectionRequests": 2,
+    "imageBytesVerified": true,
+    "returnedObjects": 10,
+    "dictionarySelectionFixture": false,
+    "aiSupplementFixture": false,
+    "syntheticTenCardFixture": true,
+    "selectionObjectCounts": [
+      4,
+      1
+    ]
+  },
+  "errors": [],
+  "scope": "Real online dictionary. Synthetic camera/vision/TTS/ASR and test tones; no paid speech, physical glasses or pronunciation-quality validation."
+}

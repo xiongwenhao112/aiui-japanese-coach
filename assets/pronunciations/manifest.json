@@ -1,0 +1,71 @@
+{
+  "generatedOn": "2026-10-18",
+  "scope": "Synthetic audio generated using the project owner API configuration. Automatically transcribed; not human or glasses listening validation.",
+  "entries": [
+    {
+      "id": "monitor",
+      "japanese": "モニター",
+      "reading": "もにたー",
+      "file": "monitor.wav",
+      "model": "qwen3-tts-flash",
+      "voice": "Cherry",
+      "durationSeconds": 0.88,
+      "automaticTranscript": "モニター。",
+      "asrModel": "qwen3-asr-flash",
+      "sha256": "aaab5b87f14b36206c9f17b88651db912c7e798e10c6b33c01ccd5c65d3fbc90",
+      "source": "output/pronunciation-audit/final/monitor.wav"
+    },
+    {
+      "id": "screen",
+      "japanese": "画面",
+      "reading": "がめん",
+      "file": "screen.wav",
+      "model": "qwen3-tts-flash",
+      "voice": "Cherry",
+      "durationSeconds": 0.88,
+      "automaticTranscript": "画面。",
+      "asrModel": "qwen3-asr-flash",
+      "sha256": "ea10e1d614a119cc8913f513782e54b1bbb8029c26f620ce323ac3b63acc9d0e",
+      "source": "output/pronunciation-audit/final/screen.wav"
+    },
+    {
+      "id": "desk",
+      "japanese": "机",
+      "reading": "つくえ",
+      "file": "desk.wav",
+      "model": "qwen3-tts-flash",
+      "voice": "Cherry",
+      "durationSeconds": 0.8,
+      "automaticTranscript": "机。",
+      "asrModel": "qwen3-asr-flash",
+      "sha256": "0c196e92a39449f71254777410241422691a8e12fda07276db53ea564aaff469",
+      "source": "output/pronunciation-audit/desk-kana/desk.wav"
+    },
+    {
+      "id": "wall",
+      "japanese": "壁",
+      "reading": "かべ",
+      "file": "wall.wav",
+      "model": "qwen3-tts-flash",
+      "voice": "Cherry",
+      "durationSeconds": 0.56,
+      "automaticTranscript": "壁。",
+      "asrModel": "qwen3-asr-flash",
+      "sha256": "12eb2d7125e237ec6a57c345934e77aaf119e609cf0676492c3bca570f169f7f",
+      "source": "output/pronunciation-audit/final/wall.wav"
+    },
+    {
+      "id": "book",
+      "japanese": "本",
+      "reading": "ほん",
+      "file": "book.wav",
+      "model": "qwen3-tts-flash",
+      "voice": "Cherry",
+      "durationSeconds": 0.32,
+      "automaticTranscript": "本。",
+      "asrModel": "qwen3-asr-flash",
+      "sha256": "997a1790ee13de5ebaafeb6a64b5869cb8dbd9f270f2960850613a323ad61606",
+      "source": "output/pronunciation-audit/final/book.wav"
+    }
+  ]
+}

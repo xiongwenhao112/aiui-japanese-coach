@@ -1,0 +1,137 @@
+[
+ {
+  "id": "01-desk",
+  "prompt": "写实照片：一张木制办公桌上放着笔记本电脑、白色马克杯、一本书、一支笔和一部手机，自然光，俯视微斜角度，清晰对焦",
+  "expect": [
+   "laptop",
+   "mug",
+   "book",
+   "pen",
+   "cell phone"
+  ],
+  "path": "/tmp/scenes/01-desk.jpg",
+  "bytes": 232220
+ },
+ {
+  "id": "02-kitchen",
+  "prompt": "写实照片：厨房台面上有一个不锈钢锅、一个平底锅、一把菜刀、一块砧板、一个白色碗和一个玻璃瓶，自然光，清晰对焦",
+  "expect": [
+   "pot",
+   "pan",
+   "knife",
+   "cutting board",
+   "bowl",
+   "bottle"
+  ],
+  "path": "/tmp/scenes/02-kitchen.jpg",
+  "bytes": 163171
+ },
+ {
+  "id": "03-bathroom",
+  "prompt": "写实照片：浴室置物架上有一瓶洗发水、一条折叠毛巾、一支牙刷、一块香皂和一个玻璃杯，白光，清晰对焦",
+  "expect": [
+   "bottle",
+   "towel",
+   "toothbrush",
+   "soap",
+   "cup"
+  ],
+  "path": "/tmp/scenes/03-bathroom.jpg",
+  "bytes": 239066
+ },
+ {
+  "id": "04-living",
+  "prompt": "写实照片：客厅里有灰色沙发、一个抱枕、一台电视、一个遥控器、一盆绿植和一张茶几，自然光，清晰对焦",
+  "expect": [
+   "sofa",
+   "pillow",
+   "tv",
+   "remote control",
+   "potted plant",
+   "table"
+  ],
+  "path": "/tmp/scenes/04-living.jpg",
+  "bytes": 223324
+ },
+ {
+  "id": "05-cafe",
+  "prompt": "写实照片：咖啡馆木桌上一杯拿铁咖啡、一个笔记本电脑、一部手机、一个笔记本和一支笔，暖光，清晰对焦",
+  "expect": [
+   "cup",
+   "laptop",
+   "cell phone",
+   "notebook",
+   "pen"
+  ],
+  "path": "/tmp/scenes/05-cafe.jpg",
+  "bytes": 245604
+ },
+ {
+  "id": "06-street",
+  "prompt": "写实照片：城市街道上有一辆汽车、一辆自行车、一个红绿灯、一棵树、一张长椅和一个垃圾桶，白天，清晰对焦",
+  "expect": [
+   "car",
+   "bicycle",
+   "traffic light",
+   "tree",
+   "bench",
+   "trash can"
+  ],
+  "path": "/tmp/scenes/06-street.jpg",
+  "bytes": 361288
+ },
+ {
+  "id": "07-park",
+  "prompt": "写实照片：公园里有一张木长椅、一棵大树、一只小狗、一颗球和一个塑料瓶，晴天，清晰对焦",
+  "expect": [
+   "bench",
+   "tree",
+   "dog",
+   "ball",
+   "bottle"
+  ],
+  "path": "/tmp/scenes/07-park.jpg",
+  "bytes": 486917
+ },
+ {
+  "id": "08-classroom",
+  "prompt": "写实照片：教室里有课桌、椅子、黑板、一本书、一支笔和一个背包，日光灯，清晰对焦",
+  "expect": [
+   "desk",
+   "chair",
+   "blackboard",
+   "book",
+   "pen",
+   "backpack"
+  ],
+  "path": "/tmp/scenes/08-classroom.jpg",
+  "bytes": 234280
+ },
+ {
+  "id": "09-bedroom",
+  "prompt": "写实照片：卧室里有一张床、两个枕头、一条毯子、一盏台灯、一部手机和一本书，柔和光线，清晰对焦",
+  "expect": [
+   "bed",
+   "pillow",
+   "blanket",
+   "lamp",
+   "cell phone",
+   "book"
+  ],
+  "path": "/tmp/scenes/09-bedroom.jpg",
+  "bytes": 203550
+ },
+ {
+  "id": "10-supermarket",
+  "prompt": "写实照片：超市货架上摆着许多塑料瓶、罐头、纸盒和水果，还有一辆购物车，明亮灯光，清晰对焦",
+  "expect": [
+   "bottle",
+   "can",
+   "box",
+   "fruit",
+   "shopping cart"
+  ],
+  "path": "/tmp/scenes/10-supermarket.jpg",
+  "bytes": 421819
+ }
+]

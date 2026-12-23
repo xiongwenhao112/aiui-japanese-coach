@@ -1,0 +1,120 @@
+{
+  "mode": "offline-reviewed-fixture",
+  "realVisionModel": false,
+  "physicalCamera": false,
+  "photoSource": "Ink bundled Blob resource",
+  "photoSha256": "3b45cee1ada9b2d58f345c1033e979236648c8ad5ce07ddf0046edeb822156b4",
+  "imageRequests": 1,
+  "selectionRequests": 1,
+  "imageBytesVerified": true,
+  "returnedObjects": 5,
+  "dictionarySelectionFixture": true,
+  "officialRuntime": "Ink 0.18.0",
+  "cardScreenshots": 5,
+  "sliderIndices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    3,
+    2,
+    1,
+    0
+  ],
+  "cardStates": [
+    {
+      "japanese": "本",
+      "reading": "ほん",
+      "dictionaryStatus": "matched"
+    },
+    {
+      "japanese": "マグカップ",
+      "reading": "まぐかっぷ",
+      "dictionaryStatus": "matched"
+    },
+    {
+      "japanese": "りんご",
+      "reading": "りんご",
+      "dictionaryStatus": "matched"
+    },
+    {
+      "japanese": "コーヒー",
+      "reading": "こーひー",
+      "dictionaryStatus": "matched"
+    },
+    {
+      "japanese": "鍵",
+      "reading": "かぎ",
+      "dictionaryStatus": "matched"
+    },
+    {
+      "japanese": "コーヒー",
+      "reading": "こーひー",
+      "dictionaryStatus": "matched"
+    },
+    {
+      "japanese": "りんご",
+      "reading": "りんご",
+      "dictionaryStatus": "matched"
+    },
+    {
+      "japanese": "マグカップ",
+      "reading": "まぐかっぷ",
+      "dictionaryStatus": "matched"
+    },
+    {
+      "japanese": "本",
+      "reading": "ほん",
+      "dictionaryStatus": "matched"
+    },
+    {
+      "japanese": "マグカップ",
+      "reading": "まぐかっぷ",
+      "dictionaryStatus": "matched"
+    },
+    {
+      "japanese": "りんご",
+      "reading": "りんご",
+      "dictionaryStatus": "matched"
+    },
+    {
+      "japanese": "コーヒー",
+      "reading": "こーひー",
+      "dictionaryStatus": "matched"
+    },
+    {
+      "japanese": "鍵",
+      "reading": "かぎ",
+      "dictionaryStatus": "matched"
+    },
+    {
+      "japanese": "コーヒー",
+      "reading": "こーひー",
+      "dictionaryStatus": "matched"
+    },
+    {
+      "japanese": "りんご",
+      "reading": "りんご",
+      "dictionaryStatus": "matched"
+    },
+    {
+      "japanese": "りんご",
+      "reading": "りんご",
+      "dictionaryStatus": "matched"
+    }
+  ],
+  "nativeSpeech": {
+    "text": "平假名：りんご。罗马音：ringo。近似中文读音：林果。",
+    "mode": "immediate",
+    "path": "speak",
+    "completed": true,
+    "testToneOnly": true
+  },
+  "directRequests": [],
+  "directCompleted": false,
+  "directPlaybackCount": 0,
+  "directThrottled": false,
+  "errors": [],
+  "scope": "Offline fixture transport, direct host speech request and UI only. The host plays a test tone; the Page receives no playback-completion signal. No real vision model, physical camera or Japanese audio verification."
+}

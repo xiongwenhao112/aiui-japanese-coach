@@ -1,0 +1,3 @@
+html, body { margin: 0; padding: 0; background: #000; width: 480px; height: 352px; }
+.shell { width: 480px; height: 352px; }
+.content { width: 448px; }
