@@ -27,6 +27,6 @@ then test, rebuild and distribute a new package at least monthly.
 
 Japanese vocabulary pronunciation samples in docs/native-audio-samples/
 are by Tofugu and WaniKani. The source recordings were converted from MP3
-to mono 16 kHz PCM WAV. The samples are distributed under CC BY-SA 4.0.
+to 16 kHz PCM WAV. The samples are distributed under CC BY-SA 4.0.
 https://github.com/tofugu/japanese-vocabulary-pronunciation-audio
 https://creativecommons.org/licenses/by-sa/4.0/

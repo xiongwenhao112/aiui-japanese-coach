@@ -2,6 +2,8 @@
 
 基于官方 **Rokid AIUI / Ink** 的眼镜智能体。由官方仓库 `packages/create-aiui-agent` 脚手架创建，使用官方 `@yodaos-pkg/aix-cli` 打包和预览。没有用网页仿制眼镜端应用。
 
+[开放数据与下载](docs/open-data.md)收录完整词表、日语词音、合成场景、评测结果及评测权重的来源与许可。
+
 ## 当前固定版本：1.0.0
 
 2026-10-22 将 0.8.35 的现有功能固定为 **1.0.0**，本次仅统一版本信息与发布产物。导入 `dist/japanese-coach-1.0.0-online.aix` 或 `dist/studio-online-1.0.0/`。
